@@ -226,82 +226,74 @@
   <div class="hero__bg" aria-hidden="true"></div>
   <div class="hero__grid-lines" aria-hidden="true"></div>
 
-  <div class="container hero__grid">
-    <div class="hero__body">
-      <p class="hero__status">
-        <span class="hero__pulse" aria-hidden="true"></span>
-        Open to AI / ML Engineer roles — Bath, UK &amp; remote
-      </p>
+  <div class="container hero__inner">
+    <picture class="hero__avatar">
+      <source type="image/webp" srcset="assets/img/portrait.webp">
+      <img src="assets/img/portrait.png" width="520" height="520"
+           alt="Sanchit Rana"
+           fetchpriority="high" decoding="async">
+    </picture>
 
-      <h1 class="hero__title" id="hero-title">
-        Sanchit Rana
-        <span class="hero__role">AI &amp; Machine Learning Engineer</span>
-      </h1>
+    <p class="hero__status">
+      <span class="hero__pulse" aria-hidden="true"></span>
+      Open to AI / ML Engineer roles &mdash; Bath, UK &amp; remote
+    </p>
 
-      <p class="hero__value">
-        I build AI systems that <strong>surface their own failure modes</strong> — instead of
-        returning unverified output and hoping nobody checks.
-      </p>
+    <h1 class="hero__title" id="hero-title">
+      Sanchit Rana
+      <span class="hero__role">AI &amp; Machine Learning Engineer</span>
+    </h1>
 
-      <p class="hero__intro">
-        MSc Artificial Intelligence candidate at the University of Bath, with three production-grade
-        systems designed, built and deployed end-to-end in Python — covering retrieval-augmented
-        generation, model training and evaluation, FastAPI services, Docker and CI/CD.
-      </p>
+    <p class="hero__value">
+      I build AI systems that <strong>surface their own failure modes</strong> &mdash; instead of
+      returning unverified output and hoping nobody checks.
+    </p>
 
-      <div class="hero__actions">
-        <a class="btn btn--primary" href="#projects">
-          View my work
-          <svg aria-hidden="true"><use href="#i-arrow-right"></use></svg>
-        </a>
-        <a class="btn btn--solid" href="assets/Sanchit_Rana_CV.pdf" download>
-          <svg aria-hidden="true"><use href="#i-download"></use></svg>
-          Download CV
-        </a>
-        <a class="btn btn--ghost" href="#contact">Get in touch</a>
-      </div>
+    <p class="hero__intro">
+      MSc Artificial Intelligence candidate at the University of Bath, with three production-grade
+      systems designed, built and deployed end-to-end in Python &mdash; covering retrieval-augmented
+      generation, model training and evaluation, FastAPI services, Docker and CI/CD.
+    </p>
 
-      <div class="hero__socials">
-        <span class="hero__socials-label">Find me</span>
-        <a class="icon-btn" href="https://github.com/Sanchitrana448" target="_blank" rel="noopener noreferrer" aria-label="GitHub profile (opens in a new tab)">
-          <svg aria-hidden="true"><use href="#i-github"></use></svg>
-        </a>
-        <a class="icon-btn" href="https://www.linkedin.com/in/sanchit--rana" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn profile (opens in a new tab)">
-          <svg aria-hidden="true"><use href="#i-linkedin"></use></svg>
-        </a>
-        <a class="icon-btn" href="mailto:sanchitrana448@gmail.com" aria-label="Email Sanchit Rana">
-          <svg aria-hidden="true"><use href="#i-mail"></use></svg>
-        </a>
-      </div>
+    <div class="hero__actions">
+      <a class="btn btn--primary" href="#projects">
+        View my work
+        <svg aria-hidden="true"><use href="#i-arrow-right"></use></svg>
+      </a>
+      <a class="btn btn--solid" href="assets/Sanchit_Rana_CV.pdf" download>
+        <svg aria-hidden="true"><use href="#i-download"></use></svg>
+        Download CV
+      </a>
+      <a class="btn btn--ghost" href="#contact">Get in touch</a>
     </div>
 
-    <aside class="hero__aside">
-      <div class="panel">
-        <figure class="portrait">
-          <picture>
-            <!-- The source photo is 553px wide, so a single asset serves every
-                 breakpoint; a smaller variant would only look soft on phones. -->
-            <source type="image/webp" srcset="assets/img/portrait.webp">
-            <img src="assets/img/portrait.jpg"
-                 width="553" height="691"
-                 alt="Sanchit Rana, AI and machine learning engineer, photographed in Bath."
-                 fetchpriority="high" decoding="async">
-          </picture>
-          <span class="portrait__scrim" aria-hidden="true"></span>
-          <figcaption class="portrait__badge">
-            <svg aria-hidden="true"><use href="#i-cap"></use></svg>
-            MSc Artificial Intelligence &middot; University of Bath
-          </figcaption>
-        </figure>
+    <div class="hero__socials">
+      <span class="hero__socials-label">Find me</span>
+      <a class="icon-btn" href="https://github.com/Sanchitrana448" target="_blank" rel="noopener noreferrer" aria-label="GitHub profile (opens in a new tab)">
+        <svg aria-hidden="true"><use href="#i-github"></use></svg>
+      </a>
+      <a class="icon-btn" href="https://www.linkedin.com/in/sanchit--rana" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn profile (opens in a new tab)">
+        <svg aria-hidden="true"><use href="#i-linkedin"></use></svg>
+      </a>
+      <a class="icon-btn" href="mailto:sanchitrana448@gmail.com" aria-label="Email Sanchit Rana">
+        <svg aria-hidden="true"><use href="#i-mail"></use></svg>
+      </a>
+    </div>
 
-        <div class="panel__metrics">
-          <div class="panel__metric"><b data-count="3">3</b><span>SYSTEMS SHIPPED</span></div>
-          <div class="panel__metric"><b data-count="100" data-suffix="%">100%</b><span>CITATION COVERAGE</span></div>
-          <div class="panel__metric"><b data-count="10" data-prefix="&lt;" data-suffix="ms">&lt;10ms</b><span>ANSWER LATENCY</span></div>
-        </div>
-      </div>
-    </aside>
-
+    <ul class="hero__metrics">
+      <li>
+        <b data-count="3">3</b>
+        <span>Production systems shipped end-to-end</span>
+      </li>
+      <li>
+        <b data-count="100" data-suffix="%">100%</b>
+        <span>Citation coverage, zero invalid citations</span>
+      </li>
+      <li>
+        <b data-count="10" data-prefix="&lt;" data-suffix="ms">&lt;10ms</b>
+        <span>Latency for a citation-grounded answer</span>
+      </li>
+    </ul>
   </div>
 </section>
 

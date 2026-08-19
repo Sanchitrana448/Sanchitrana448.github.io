@@ -189,7 +189,7 @@ ul, ol { padding: 0; list-style: none; }
 /* ---- Print -------------------------------------------------------------- */
 
 @media print {
-  .nav, .hero__aside, .theme-toggle, .contact__form, .footer__top { display: none !important; }
+  .nav, .theme-toggle, .contact__form, .footer__top { display: none !important; }
   body { background: #fff; color: #000; }
   .section { padding-block: 1.5rem; page-break-inside: avoid; }
 }

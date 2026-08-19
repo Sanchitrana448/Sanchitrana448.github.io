@@ -167,7 +167,7 @@
 
 .hero {
   position: relative;
-  padding-block: clamp(3rem, 1.5rem + 7vw, 6.5rem) clamp(4rem, 2rem + 7vw, 7rem);
+  padding-block: clamp(2.25rem, 1.5rem + 2.5vw, 4rem) clamp(3rem, 2rem + 3vw, 5rem);
   overflow: hidden;
 }
 
@@ -196,10 +196,21 @@
   -webkit-mask-image: radial-gradient(70% 60% at 50% 30%, #000 30%, transparent 78%);
 }
 
-.hero__grid {
-  display: grid;
-  gap: clamp(2.5rem, 1rem + 6vw, 4rem);
-  align-items: center;
+.hero__inner { position: relative; }
+
+/* Small, quiet portrait. The feathered edge on the asset means it needs no
+   frame or border to sit properly on the hero background. */
+.hero__avatar {
+  display: block;
+  width: clamp(88px, 19vw, 124px);
+  margin-bottom: var(--s-5);
+}
+
+.hero__avatar img {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1;
+  border-radius: 50%;
 }
 
 .hero__status {
@@ -248,7 +259,7 @@
 
 .hero__value {
   margin-top: var(--s-5);
-  max-width: 34rem;
+  max-width: 36rem;
   font-size: var(--fs-lg);
   color: var(--text);
 }
@@ -257,7 +268,7 @@
 
 .hero__intro {
   margin-top: var(--s-4);
-  max-width: 36rem;
+  max-width: 38rem;
   color: var(--text-soft);
 }
 
@@ -272,9 +283,7 @@
   display: flex;
   align-items: center;
   gap: 0.6rem;
-  margin-top: var(--s-6);
-  padding-top: var(--s-5);
-  border-top: 1px solid var(--border);
+  margin-top: var(--s-5);
 }
 
 .hero__socials-label {
@@ -283,105 +292,39 @@
   letter-spacing: var(--tracking-eyebrow);
   text-transform: uppercase;
   color: var(--text-mute);
-  margin-right: auto;
+  margin-right: 0.4rem;
 }
 
-/* Hero visual: a live-looking system panel instead of stock photography */
-.hero__aside { position: relative; }
-
-.panel {
-  position: relative;
-  border: 1px solid var(--border);
-  border-radius: var(--r-lg);
-  background: linear-gradient(180deg, var(--surface), var(--bg-soft));
-  box-shadow: var(--shadow-lg);
-  overflow: hidden;
-}
-
-
-/* Portrait card - the person is the focal point of the hero */
-.portrait {
-  position: relative;
-  margin: 0;
-  display: block;
-  background: var(--surface-2);
-}
-
-.portrait img {
-  display: block;
-  width: 100%;
-  height: auto;
-  aspect-ratio: 4 / 5;
-  object-fit: cover;
-  object-position: 50% 20%;
-}
-
-.portrait__scrim {
-  position: absolute;
-  inset: auto 0 0 0;
-  height: 42%;
-  pointer-events: none;
-  background: linear-gradient(to top, rgba(7, 10, 16, 0.86), rgba(7, 10, 16, 0));
-}
-
-.portrait__badge {
-  position: absolute;
-  left: 0.85rem;
-  right: 0.85rem;
-  bottom: 0.85rem;
-  display: inline-flex;
-  align-items: center;
-  gap: 0.55rem;
-  padding: 0.5rem 0.8rem;
-  border: 1px solid rgba(255, 255, 255, 0.18);
-  border-radius: var(--r-full);
-  background: rgba(9, 13, 20, 0.66);
-  backdrop-filter: blur(10px);
-  -webkit-backdrop-filter: blur(10px);
-  color: #eef2f8;
-  font-size: var(--fs-xs);
-  font-weight: 600;
-  line-height: 1.3;
-}
-
-.portrait__badge svg { flex: none; width: 1rem; height: 1rem; color: var(--accent); }
-
-@supports not (backdrop-filter: blur(1px)) {
-  .portrait__badge { background: rgba(9, 13, 20, 0.88); }
-}
-
-.panel__metrics {
+/* Evidence band closing the hero */
+.hero__metrics {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 1px;
-  background: var(--border);
+  gap: var(--s-4) var(--s-6);
+  margin-top: var(--s-6);
+  padding-top: var(--s-5);
   border-top: 1px solid var(--border);
 }
 
-.panel__metric {
-  background: var(--surface);
-  padding: 0.85rem 0.7rem;
-  text-align: center;
-}
-
-.panel__metric b {
+.hero__metrics b {
   display: block;
   font-family: var(--font-display);
-  font-size: var(--fs-lg);
+  font-size: clamp(1.7rem, 1.4rem + 1.1vw, 2.2rem);
+  font-weight: 700;
+  line-height: 1;
+  letter-spacing: -0.03em;
   color: var(--accent);
-  letter-spacing: -0.02em;
+  font-variant-numeric: tabular-nums;
 }
 
-.panel__metric span {
+.hero__metrics span {
   display: block;
-  margin-top: 0.15rem;
-  font-size: 0.72rem;
-  color: var(--text-mute);
-  letter-spacing: 0.03em;
+  margin-top: 0.45rem;
+  font-size: var(--fs-sm);
+  color: var(--text-soft);
+  max-width: 15rem;
 }
 
-@media (min-width: 980px) {
-  .hero__grid { grid-template-columns: 1.05fr 0.95fr; gap: clamp(2rem, 1rem + 3vw, 4rem); }
+@media (min-width: 680px) {
+  .hero__metrics { grid-template-columns: repeat(3, 1fr); }
 }
 
 /* ---- About --------------------------------------------------------------- */

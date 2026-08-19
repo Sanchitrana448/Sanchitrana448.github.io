@@ -56,17 +56,23 @@ and `sitemap.xml`.
 
 ## The portrait
 
-`assets/img/portrait.jpg` and `.webp` are generated from `Potrait.jpg` in the
-project root, cropped to 4:5 and anchored near the top so the face sits high in
-the frame.
+`assets/img/portrait.webp` (with a quantised `portrait.png` fallback) is a small
+circular black-and-white headshot, generated from `Potrait.jpg` in the project
+root. Three things were done to it deliberately:
 
-To swap in a new photo, export a 4:5 crop at roughly 553×691 or larger and
-overwrite `assets/img/portrait.jpg` and `assets/img/portrait.webp`. The CSS uses
-`object-fit: cover` with `object-position: 50% 20%`, so a slightly different
-crop still frames sensibly — adjust that one value in
-`assets/css/sections.css` if the face sits too high or low.
+- **Greyscale with a mild contrast lift**, so it reads as a portrait rather than
+  a snapshot and never fights the accent colour.
+- **A defocused surround.** An elliptical mask following the head keeps the face
+  sharp while the wall and window behind him blur and lose contrast.
+- **A feathered rim.** The alpha ramps out over the last few pixels, so the
+  circle dissolves into the page instead of cutting against it — which is why
+  the same file works on both the dark and the light theme with no frame,
+  border or backing plate.
 
-`assets/img/og.jpg` is the 1200×630 social-share card that appears when the link
+It renders at 88-124px. To swap the photo, replace both files with a square
+image given the same treatment; nothing in the CSS needs changing.
+
+`assets/img/og.jpg` is the 1200x630 social-share card that appears when the link
 is posted to LinkedIn, Slack or X. It embeds the same portrait, so regenerate it
 if you change the photo.
 
@@ -91,7 +97,7 @@ assets/
     case-modal.js           Project case-study dialog
     contact-form.js         Form validation, mailto compose, copy-email
   img/
-    portrait.jpg / .webp    Hero portrait (4:5)
+    portrait.webp / .png    Circular B&W hero portrait
     og.jpg                  1200x630 social-share card
     favicon.svg
 robots.txt, sitemap.xml
@@ -187,7 +193,7 @@ These are properties of the build worth preserving if you edit it:
   restores focus to the button that opened it, and Escape closes both the dialog
   and the mobile menu.
 - **Touch.** Interactive controls are at least 44×44 CSS px on coarse pointers.
-- **Weight.** Around 300 KB uncompressed for the entire site including the
+- **Weight.** Around 210 KB uncompressed for the entire site including the
   portrait, with Google Fonts as the only third-party request.
 - **Layout stability.** The portrait carries explicit `width`/`height` and a
   fixed `aspect-ratio`, so nothing shifts as it loads.
