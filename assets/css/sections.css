@@ -202,8 +202,41 @@
    frame or border to sit properly on the hero background. */
 .hero__avatar {
   display: block;
+  position: relative;
   width: clamp(88px, 19vw, 124px);
   margin-bottom: var(--s-5);
+}
+
+/* A soft bloom so the portrait reads as placed rather than dropped in */
+.hero__avatar::before {
+  content: "";
+  position: absolute;
+  inset: -18%;
+  z-index: -1;
+  border-radius: 50%;
+  background: radial-gradient(circle at 50% 45%, var(--accent-soft), transparent 68%);
+}
+
+/* From here the hero is two columns: text on the left, portrait beside the
+   heading on the right, with the metrics band spanning both underneath. */
+@media (min-width: 900px) {
+  .hero__inner {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    column-gap: clamp(2rem, 1rem + 3vw, 4.5rem);
+    align-items: center;
+  }
+
+  .hero__body { grid-column: 1; grid-row: 1; }
+
+  .hero__avatar {
+    grid-column: 2;
+    grid-row: 1;
+    width: clamp(190px, 21vw, 270px);
+    margin-bottom: 0;
+  }
+
+  .hero__metrics { grid-column: 1 / -1; grid-row: 2; }
 }
 
 .hero__avatar img {
