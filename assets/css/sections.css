@@ -207,14 +207,10 @@
   margin-bottom: var(--s-5);
 }
 
-/* A soft bloom so the portrait reads as placed rather than dropped in */
-.hero__avatar::before {
-  content: "";
-  position: absolute;
-  inset: -18%;
-  z-index: -1;
-  border-radius: 50%;
-  background: radial-gradient(circle at 50% 45%, var(--accent-soft), transparent 68%);
+/* The portrait carries its own studio backdrop, so it needs a defining edge
+   and a little lift rather than a glow behind it. */
+.hero__avatar img {
+  box-shadow: 0 0 0 1px var(--border), var(--shadow-lg);
 }
 
 /* From here the hero is two columns: text on the left, portrait beside the

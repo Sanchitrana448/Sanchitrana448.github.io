@@ -56,31 +56,37 @@ and `sitemap.xml`.
 
 ## The portrait
 
-`assets/img/portrait.webp` (with a quantised `portrait.png` fallback) is a small
-circular black-and-white headshot, generated from `Potrait.jpg` in the project
-root. Three things were done to it deliberately:
+`assets/img/portrait.webp` (with a quantised `portrait.png` fallback) is a
+circular black-and-white headshot built from `Potrait_new.png` in the project
+root by `tools/make_portrait.py`. Three things happen to it:
 
-- **Greyscale with a mild contrast lift**, so it reads as a portrait rather than
-  a snapshot and never fights the accent colour.
-- **A wider frame than the source allows.** The selfie is tight, so the square
-  canvas is built larger than the file and the margins are filled with a
-  blurred, scaled copy of the same photo. That fill lands in the defocused zone
-  under the feathered rim, so the join does not read.
-- **A defocused surround.** An elliptical mask following the head keeps the face
-  sharp while the wall and window behind him blur and lose contrast. Note the
-  window sits directly behind his head, so no geometric mask can remove it
-  entirely — a photo against a plain wall would.
-- **A feathered rim.** The alpha ramps out over the last few pixels, so the
-  circle dissolves into the page instead of cutting against it — which is why
-  the same file works on both the dark and the light theme with no frame,
-  border or backing plate.
+- **The backdrop is keyed out.** The source is shot against a flat purple
+  studio wall, and purple is far from skin, hair and black tailoring on a
+  simple `(R+B)/2 - G` measure, so the subject separates on colour rather than
+  by guessing at his shape. The mask is median-filtered, eroded slightly to bite
+  off purple spill at the hair edge, then softened by about a pixel.
+- **He is composited onto a synthetic grey gradient.** This matters: his suit is
+  nearly black, so on a transparent circle it would disappear into the dark
+  theme and leave a floating head. A mid grey backdrop separates him and reads
+  correctly on both themes.
+- **The framing is synthetic too.** The source has barely 90px above his head,
+  nowhere near enough headroom for a circle. Because the backdrop is generated,
+  he can simply be placed on a larger canvas at whatever position gives a proper
+  head-and-shoulders crop — currently his head fills about 52% of the frame.
 
 It renders at 141-198px stacked on phones and tablets, and 280-432px beside the
-heading from 1000px up. The asset is 780px square so it still holds up on a
-high-DPI display at the largest size — note the source photo is only 553px
-wide, so that last stretch is upscaled and cannot gain real detail. To swap the
-photo, replace both files with a square image given the same treatment; nothing
-in the CSS needs changing.
+heading from 1000px up, from a 780px asset. The circle is opaque, so the CSS
+gives it a one-pixel ring and a soft shadow rather than a glow.
+
+To swap the photo, drop a replacement at `Potrait_new.png` and run:
+
+```bash
+python tools/make_portrait.py
+```
+
+If the new shot is against a different backdrop colour, adjust the `P` measure
+and the `HI`/`LO` thresholds at the top of that script, and the `HEAD_TOP`,
+`HEAD_BOTTOM` and `HEAD_CX` constants that set the framing.
 
 `assets/img/og.jpg` is the 1200x630 social-share card that appears when the link
 is posted to LinkedIn, Slack or X. It embeds the same portrait, so regenerate it
@@ -110,6 +116,7 @@ assets/
     portrait.webp / .png    Circular B&W hero portrait
     og.jpg                  1200x630 social-share card
     favicon.svg
+tools/make_portrait.py         Regenerates the portrait from the source photo
 robots.txt, sitemap.xml
 ```
 
