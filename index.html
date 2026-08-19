@@ -1,0 +1,1330 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sanchit Rana — AI &amp; Machine Learning Engineer</title>
+
+<meta name="description" content="Sanchit Rana is an AI and Machine Learning Engineer and MSc Artificial Intelligence candidate at the University of Bath. Three production-grade AI systems built and deployed end-to-end in Python: RAG, document intelligence and MLOps.">
+<meta name="author" content="Sanchit Rana">
+<meta name="theme-color" content="#070a10" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#fbfcfe" media="(prefers-color-scheme: light)">
+
+<link rel="canonical" href="https://sanchitrana448.github.io/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Sanchit Rana">
+<meta property="og:title" content="Sanchit Rana — AI &amp; Machine Learning Engineer">
+<meta property="og:description" content="Production-grade AI systems built end-to-end in Python — retrieval-augmented generation, document intelligence and MLOps. MSc Artificial Intelligence, University of Bath.">
+<meta property="og:url" content="https://sanchitrana448.github.io/">
+<meta property="og:image" content="https://sanchitrana448.github.io/assets/img/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Sanchit Rana — AI &amp; Machine Learning Engineer">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Sanchit Rana — AI &amp; Machine Learning Engineer">
+<meta name="twitter:description" content="Production-grade AI systems built end-to-end in Python — RAG, document intelligence and MLOps.">
+<meta name="twitter:image" content="https://sanchitrana448.github.io/assets/img/og.jpg">
+
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/img/favicon.svg">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Sora:wght@600;700&display=swap">
+
+<link rel="stylesheet" href="assets/css/tokens.css">
+<link rel="stylesheet" href="assets/css/base.css">
+<link rel="stylesheet" href="assets/css/components.css">
+<link rel="stylesheet" href="assets/css/sections.css">
+
+<script>
+  /* Set the theme and the js flag before first paint to avoid a flash. */
+  (function () {
+    var d = document.documentElement;
+    d.classList.add("js");
+    try {
+      var saved = localStorage.getItem("theme");
+      if (saved === "light" || saved === "dark") {
+        d.setAttribute("data-theme", saved);
+      } else if (window.matchMedia("(prefers-color-scheme: light)").matches) {
+        d.setAttribute("data-theme", "light");
+      }
+    } catch (e) {}
+  })();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Sanchit Rana",
+  "jobTitle": "AI & Machine Learning Engineer",
+  "email": "mailto:sanchitrana448@gmail.com",
+  "telephone": "+44 7352 671920",
+  "url": "https://sanchitrana448.github.io/",
+  "address": { "@type": "PostalAddress", "addressLocality": "Bath", "addressCountry": "GB" },
+  "alumniOf": [
+    { "@type": "CollegeOrUniversity", "name": "University of Bath" },
+    { "@type": "CollegeOrUniversity", "name": "Maharshi Dayanand University" }
+  ],
+  "knowsAbout": ["Retrieval-Augmented Generation", "Large Language Models", "Machine Learning", "MLOps", "FastAPI", "PyTorch", "Docker", "Python"],
+  "sameAs": ["https://www.linkedin.com/in/sanchit--rana", "https://github.com/Sanchitrana448"]
+}
+</script>
+</head>
+
+<body id="top">
+
+<a class="skip-link" href="#main">Skip to content</a>
+
+<!-- ==========================================================================
+     Icon sprite — one definition per icon, referenced with <use> everywhere.
+     ========================================================================== -->
+<svg width="0" height="0" aria-hidden="true" focusable="false" style="position:absolute">
+  <symbol id="i-github" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/>
+  </symbol>
+  <symbol id="i-linkedin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/>
+  </symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 6-10 7L2 6"/>
+  </symbol>
+  <symbol id="i-phone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/>
+  </symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/>
+  </symbol>
+  <symbol id="i-download" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m7 10 5 5 5-5"/><path d="M12 15V3"/>
+  </symbol>
+  <symbol id="i-arrow-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M5 12h14"/><path d="m12 5 7 7-7 7"/>
+  </symbol>
+  <symbol id="i-arrow-up" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M12 19V5"/><path d="m5 12 7-7 7 7"/>
+  </symbol>
+  <symbol id="i-external" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><path d="M15 3h6v6"/><path d="M10 14 21 3"/>
+  </symbol>
+  <symbol id="i-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><path d="m22 4-10 10.01-3-3"/>
+  </symbol>
+  <symbol id="i-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
+    <path d="M4 7h16"/><path d="M4 12h16"/><path d="M4 17h16"/>
+  </symbol>
+  <symbol id="i-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
+    <path d="M6 6 18 18"/><path d="M18 6 6 18"/>
+  </symbol>
+  <symbol id="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="12" cy="12" r="4.2"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/>
+  </symbol>
+  <symbol id="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+  </symbol>
+  <symbol id="i-code" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+    <path d="m16 18 6-6-6-6"/><path d="m8 6-6 6 6 6"/>
+  </symbol>
+  <symbol id="i-cpu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="4" y="4" width="16" height="16" rx="2"/><rect x="9" y="9" width="6" height="6"/><path d="M9 1v3M15 1v3M9 20v3M15 20v3M20 9h3M20 14h3M1 9h3M1 14h3"/>
+  </symbol>
+  <symbol id="i-spark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M13 2 3 14h9l-1 8 10-12h-9l1-8z"/>
+  </symbol>
+  <symbol id="i-server" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="2" y="3" width="20" height="8" rx="2"/><rect x="2" y="13" width="20" height="8" rx="2"/><path d="M6 7h.01M6 17h.01"/>
+  </symbol>
+  <symbol id="i-wrench" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/>
+  </symbol>
+  <symbol id="i-cap" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M22 10 12 5 2 10l10 5 10-5z"/><path d="M6 12v5c3 2.5 9 2.5 12 0v-5"/>
+  </symbol>
+  <symbol id="i-shield" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/>
+  </symbol>
+  <symbol id="i-target" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.4"/>
+  </symbol>
+  <symbol id="i-activity" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M22 12h-4l-3 9L9 3l-3 9H2"/>
+  </symbol>
+  <symbol id="i-layers" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M12 2 2 7l10 5 10-5-10-5z"/><path d="m2 17 10 5 10-5"/><path d="m2 12 10 5 10-5"/>
+  </symbol>
+  <symbol id="i-send" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M22 2 11 13"/><path d="M22 2 15 22l-4-9-9-4 20-7z"/>
+  </symbol>
+  <symbol id="i-eye" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7-10-7-10-7z"/><circle cx="12" cy="12" r="3"/>
+  </symbol>
+  <symbol id="i-copy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/>
+  </symbol>
+</svg>
+
+<!-- ==========================================================================
+     Navigation
+     ========================================================================== -->
+<header class="nav" id="nav">
+  <div class="container nav__inner">
+    <a class="nav__brand" href="#top" aria-label="Sanchit Rana — back to top">
+      <span class="nav__mark" aria-hidden="true">SR</span>
+      <span>Sanchit Rana</span>
+      <span class="nav__brand-sub" aria-hidden="true">/ AI Engineer</span>
+    </a>
+
+    <nav class="nav__links" aria-label="Section navigation">
+      <a class="nav__link" href="#about">About</a>
+      <a class="nav__link" href="#skills">Skills</a>
+      <a class="nav__link" href="#education">Education</a>
+      <a class="nav__link" href="#projects">Projects</a>
+      <a class="nav__link" href="#highlights">Highlights</a>
+      <a class="nav__link" href="#contact">Contact</a>
+    </nav>
+
+    <div class="nav__actions">
+      <button class="icon-btn theme-toggle" id="theme-toggle" type="button" aria-label="Switch to light theme" aria-pressed="false">
+        <svg class="theme-toggle__sun" aria-hidden="true"><use href="#i-sun"></use></svg>
+        <svg class="theme-toggle__moon" aria-hidden="true"><use href="#i-moon"></use></svg>
+      </button>
+
+      <a class="btn btn--primary btn--sm nav__cta" href="assets/Sanchit_Rana_CV.pdf" download>
+        <svg aria-hidden="true"><use href="#i-download"></use></svg>
+        Download CV
+      </a>
+
+      <button class="icon-btn nav__toggle" id="nav-toggle" type="button"
+              aria-label="Open menu" aria-expanded="false" aria-controls="nav-drawer">
+        <svg class="nav__toggle-open" aria-hidden="true"><use href="#i-menu"></use></svg>
+        <svg class="nav__toggle-close" aria-hidden="true"><use href="#i-close"></use></svg>
+      </button>
+    </div>
+  </div>
+
+  <div class="nav__drawer" id="nav-drawer">
+    <a class="nav__link" href="#about" data-index="01">About</a>
+    <a class="nav__link" href="#skills" data-index="02">Skills</a>
+    <a class="nav__link" href="#education" data-index="03">Education</a>
+    <a class="nav__link" href="#projects" data-index="04">Projects</a>
+    <a class="nav__link" href="#highlights" data-index="05">Highlights</a>
+    <a class="nav__link" href="#contact" data-index="06">Contact</a>
+    <a class="btn btn--primary btn--full" href="assets/Sanchit_Rana_CV.pdf" download>
+      <svg aria-hidden="true"><use href="#i-download"></use></svg>
+      Download CV
+    </a>
+  </div>
+</header>
+
+<main id="main">
+
+<!-- ==========================================================================
+     Hero
+     ========================================================================== -->
+<section class="hero" aria-labelledby="hero-title">
+  <div class="hero__bg" aria-hidden="true"></div>
+  <div class="hero__grid-lines" aria-hidden="true"></div>
+
+  <div class="container hero__grid">
+    <div class="hero__body">
+      <p class="hero__status">
+        <span class="hero__pulse" aria-hidden="true"></span>
+        Open to AI / ML Engineer roles — Bath, UK &amp; remote
+      </p>
+
+      <h1 class="hero__title" id="hero-title">
+        Sanchit Rana
+        <span class="hero__role">AI &amp; Machine Learning Engineer</span>
+      </h1>
+
+      <p class="hero__value">
+        I build AI systems that <strong>surface their own failure modes</strong> — instead of
+        returning unverified output and hoping nobody checks.
+      </p>
+
+      <p class="hero__intro">
+        MSc Artificial Intelligence candidate at the University of Bath, with three production-grade
+        systems designed, built and deployed end-to-end in Python — covering retrieval-augmented
+        generation, model training and evaluation, FastAPI services, Docker and CI/CD.
+      </p>
+
+      <div class="hero__actions">
+        <a class="btn btn--primary" href="#projects">
+          View my work
+          <svg aria-hidden="true"><use href="#i-arrow-right"></use></svg>
+        </a>
+        <a class="btn btn--solid" href="assets/Sanchit_Rana_CV.pdf" download>
+          <svg aria-hidden="true"><use href="#i-download"></use></svg>
+          Download CV
+        </a>
+        <a class="btn btn--ghost" href="#contact">Get in touch</a>
+      </div>
+
+      <div class="hero__socials">
+        <span class="hero__socials-label">Find me</span>
+        <a class="icon-btn" href="https://github.com/Sanchitrana448" target="_blank" rel="noopener noreferrer" aria-label="GitHub profile (opens in a new tab)">
+          <svg aria-hidden="true"><use href="#i-github"></use></svg>
+        </a>
+        <a class="icon-btn" href="https://www.linkedin.com/in/sanchit--rana" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn profile (opens in a new tab)">
+          <svg aria-hidden="true"><use href="#i-linkedin"></use></svg>
+        </a>
+        <a class="icon-btn" href="mailto:sanchitrana448@gmail.com" aria-label="Email Sanchit Rana">
+          <svg aria-hidden="true"><use href="#i-mail"></use></svg>
+        </a>
+      </div>
+    </div>
+
+    <aside class="hero__aside">
+      <div class="panel">
+        <figure class="portrait">
+          <picture>
+            <!-- The source photo is 553px wide, so a single asset serves every
+                 breakpoint; a smaller variant would only look soft on phones. -->
+            <source type="image/webp" srcset="assets/img/portrait.webp">
+            <img src="assets/img/portrait.jpg"
+                 width="553" height="691"
+                 alt="Sanchit Rana, AI and machine learning engineer, photographed in Bath."
+                 fetchpriority="high" decoding="async">
+          </picture>
+          <span class="portrait__scrim" aria-hidden="true"></span>
+          <figcaption class="portrait__badge">
+            <svg aria-hidden="true"><use href="#i-cap"></use></svg>
+            MSc Artificial Intelligence &middot; University of Bath
+          </figcaption>
+        </figure>
+
+        <div class="panel__metrics">
+          <div class="panel__metric"><b data-count="3">3</b><span>SYSTEMS SHIPPED</span></div>
+          <div class="panel__metric"><b data-count="100" data-suffix="%">100%</b><span>CITATION COVERAGE</span></div>
+          <div class="panel__metric"><b data-count="10" data-prefix="&lt;" data-suffix="ms">&lt;10ms</b><span>ANSWER LATENCY</span></div>
+        </div>
+      </div>
+    </aside>
+
+  </div>
+</section>
+
+<!-- ==========================================================================
+     About
+     ========================================================================== -->
+<section class="section section--soft" id="about" aria-labelledby="about-title">
+  <div class="container">
+    <div class="section__head reveal">
+      <p class="eyebrow">About</p>
+      <h2 class="section__title" id="about-title">Reliability is the feature</h2>
+      <p class="section__lead">
+        Most AI demos are impressive until you ask them to prove something. I build the part
+        that comes after the demo.
+      </p>
+    </div>
+
+    <div class="about__grid">
+      <div class="about__prose reveal">
+        <p>
+          I am an <strong>MSc Artificial Intelligence candidate at the University of Bath</strong>,
+          with a computer software engineering background from my BCA. That combination is
+          deliberate: I wanted the modelling depth of an AI degree on top of the engineering
+          habits that get software into production and keep it there.
+        </p>
+        <p>
+          Everything I build, I build <strong>end-to-end in Python</strong> — data validation,
+          model training and evaluation, retrieval pipelines, REST APIs with FastAPI, Docker
+          containers, automated tests and CI/CD. Three of those systems are live and public,
+          not slide decks.
+        </p>
+        <p>
+          The thread running through all of them is <strong>honest failure</strong>. A RAG engine
+          that checks its own citations. A document parser that flags a suspicious currency
+          amount for a human instead of returning it as fact. A churn model I benchmarked well
+          and then <strong>declared unfit for its use case</strong>, because a 0.30 recall does not
+          retain customers no matter how good the ROC-AUC looks.
+        </p>
+        <p>
+          I am looking for <strong>AI Engineer, Machine Learning Engineer or Generative AI
+          Engineer</strong> roles where model reliability, evaluation and deployment are treated
+          as first-class engineering problems.
+        </p>
+      </div>
+
+      <div class="about__side">
+        <div class="stats reveal">
+          <div class="stat">
+            <span class="stat__num" data-count="3">3</span>
+            <span class="stat__label">Systems deployed</span>
+            <span class="stat__note">Built, containerised and live end-to-end</span>
+          </div>
+          <div class="stat">
+            <span class="stat__num" data-count="7">7</span>
+            <span class="stat__label">RAG pipeline stages</span>
+            <span class="stat__note">Decomposition through citation validation</span>
+          </div>
+          <div class="stat">
+            <span class="stat__num" data-count="0">0</span>
+            <span class="stat__label">Invalid citations</span>
+            <span class="stat__note">Across ResearchPilot AI testing</span>
+          </div>
+          <div class="stat">
+            <span class="stat__num" data-count="6">6</span>
+            <span class="stat__label">Document types</span>
+            <span class="stat__note">Classified and field-extracted in DocMind</span>
+          </div>
+        </div>
+
+        <div class="card reveal">
+          <h3 class="card__title" style="font-size:var(--fs-lg);margin-bottom:var(--s-4)">How I work</h3>
+          <ul class="focus-list">
+            <li><svg aria-hidden="true"><use href="#i-check"></use></svg><span>Measure before claiming — held-out test sets, not validation scores</span></li>
+            <li><svg aria-hidden="true"><use href="#i-check"></use></svg><span>Design the failure path first, then the happy path</span></li>
+            <li><svg aria-hidden="true"><use href="#i-check"></use></svg><span>Ship it containerised, tested and documented or it is not done</span></li>
+            <li><svg aria-hidden="true"><use href="#i-check"></use></svg><span>Keep a human in the loop wherever confidence is low</span></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ==========================================================================
+     Skills
+     ========================================================================== -->
+<section class="section" id="skills" aria-labelledby="skills-title">
+  <div class="container">
+    <div class="section__head reveal">
+      <p class="eyebrow">Skills</p>
+      <h2 class="section__title" id="skills-title">The toolkit behind the systems</h2>
+      <p class="section__lead">
+        Grouped by what they actually do. Everything listed here has been used to build or ship
+        something on this page.
+      </p>
+    </div>
+
+    <div class="skills__grid">
+      <div class="card card--hover skill-group reveal">
+        <div class="skill-group__head">
+          <span class="skill-group__icon" aria-hidden="true"><svg><use href="#i-code"></use></svg></span>
+          <div>
+            <h3 class="skill-group__title">Languages</h3>
+            <p class="skill-group__note">Primary: Python</p>
+          </div>
+        </div>
+        <ul class="tag-list">
+          <li class="tag tag--accent">Python</li><li class="tag tag--accent">SQL</li>
+          <li class="tag">JavaScript</li><li class="tag">HTML</li><li class="tag">CSS</li><li class="tag">Bash</li>
+        </ul>
+      </div>
+
+      <div class="card card--hover skill-group reveal">
+        <div class="skill-group__head">
+          <span class="skill-group__icon" aria-hidden="true"><svg><use href="#i-cpu"></use></svg></span>
+          <div>
+            <h3 class="skill-group__title">Machine learning &amp; deep learning</h3>
+            <p class="skill-group__note">Modelling &amp; evaluation</p>
+          </div>
+        </div>
+        <ul class="tag-list">
+          <li class="tag tag--accent">PyTorch</li><li class="tag tag--accent">Scikit-learn</li>
+          <li class="tag">Pandas</li><li class="tag">NumPy</li>
+          <li class="tag">Supervised learning</li><li class="tag">Unsupervised learning</li>
+          <li class="tag">Feature engineering</li><li class="tag">Model evaluation</li>
+          <li class="tag">ROC-AUC</li><li class="tag">Precision &amp; recall</li><li class="tag">F1</li>
+          <li class="tag">Class imbalance</li><li class="tag">Threshold tuning</li><li class="tag">Computer vision</li>
+        </ul>
+      </div>
+
+      <div class="card card--hover skill-group reveal">
+        <div class="skill-group__head">
+          <span class="skill-group__icon" aria-hidden="true"><svg><use href="#i-spark"></use></svg></span>
+          <div>
+            <h3 class="skill-group__title">Generative AI &amp; LLMs</h3>
+            <p class="skill-group__note">Retrieval &amp; grounding</p>
+          </div>
+        </div>
+        <ul class="tag-list">
+          <li class="tag tag--accent">RAG</li><li class="tag tag--accent">LangChain</li>
+          <li class="tag">Large language models</li><li class="tag">Vector databases</li>
+          <li class="tag">Prompt engineering</li><li class="tag">OpenAI API</li>
+          <li class="tag">Semantic search</li><li class="tag">NLP</li>
+          <li class="tag">TF-IDF</li><li class="tag">Cosine similarity</li>
+        </ul>
+      </div>
+
+      <div class="card card--hover skill-group reveal">
+        <div class="skill-group__head">
+          <span class="skill-group__icon" aria-hidden="true"><svg><use href="#i-server"></use></svg></span>
+          <div>
+            <h3 class="skill-group__title">MLOps &amp; backend</h3>
+            <p class="skill-group__note">Ship &amp; keep it running</p>
+          </div>
+        </div>
+        <ul class="tag-list">
+          <li class="tag tag--accent">FastAPI</li><li class="tag tag--accent">Docker</li>
+          <li class="tag tag--accent">CI/CD</li>
+          <li class="tag">REST API design</li><li class="tag">GitHub Actions</li><li class="tag">Git</li>
+          <li class="tag">Model registry</li><li class="tag">Model versioning</li>
+          <li class="tag">Model monitoring</li><li class="tag">Drift detection</li>
+          <li class="tag">Cloud deployment</li><li class="tag">Pydantic</li><li class="tag">Uvicorn</li>
+        </ul>
+      </div>
+
+      <div class="card card--hover skill-group reveal">
+        <div class="skill-group__head">
+          <span class="skill-group__icon" aria-hidden="true"><svg><use href="#i-wrench"></use></svg></span>
+          <div>
+            <h3 class="skill-group__title">Tools &amp; practices</h3>
+            <p class="skill-group__note">Quality &amp; process</p>
+          </div>
+        </div>
+        <ul class="tag-list">
+          <li class="tag tag--accent">Pytest</li>
+          <li class="tag">Unit testing</li><li class="tag">Data validation</li>
+          <li class="tag">OCR</li><li class="tag">Human-in-the-loop systems</li>
+          <li class="tag">Technical documentation</li><li class="tag">Agile</li>
+        </ul>
+      </div>
+    </div>
+
+    <p class="skills__foot reveal">
+      No proficiency percentages here on purpose — a number like “Python 87%” is not something
+      anyone can verify. The projects below are the evidence instead.
+    </p>
+  </div>
+</section>
+
+<!-- ==========================================================================
+     Education
+     ========================================================================== -->
+<section class="section section--soft" id="education" aria-labelledby="education-title">
+  <div class="container">
+    <div class="section__head reveal">
+      <p class="eyebrow">Education</p>
+      <h2 class="section__title" id="education-title">Academic foundation</h2>
+      <p class="section__lead">
+        A software engineering degree first, then a specialist AI master's — engineering practice
+        underneath the modelling theory.
+      </p>
+    </div>
+
+    <div class="timeline edu__grid">
+      <article class="timeline__item reveal">
+        <span class="timeline__dot" aria-hidden="true"></span>
+        <div class="card card--hover">
+          <div class="edu__head">
+            <div class="edu__id">
+              <span class="edu__icon" aria-hidden="true"><svg><use href="#i-cap"></use></svg></span>
+              <div>
+                <h3 class="edu__degree">MSc Artificial Intelligence</h3>
+                <p class="edu__where">University of Bath — Bath, United Kingdom</p>
+              </div>
+            </div>
+            <p class="edu__dates">Sep 2025 — Sep 2026</p>
+          </div>
+          <div class="edu__modules">
+            <span class="edu__modules-label">Relevant modules</span>
+            <ul class="tag-list">
+              <li class="tag">Machine Learning</li>
+              <li class="tag">Deep Learning</li>
+              <li class="tag">Reinforcement Learning</li>
+              <li class="tag">Applied Artificial Intelligence</li>
+            </ul>
+          </div>
+          <p class="text-soft" style="margin-top:var(--s-4);font-size:var(--fs-sm)">
+            Studying alongside building — every project on this site was designed, deployed and
+            tested during the programme.
+          </p>
+        </div>
+      </article>
+
+      <article class="timeline__item reveal">
+        <span class="timeline__dot" aria-hidden="true"></span>
+        <div class="card card--hover">
+          <div class="edu__head">
+            <div class="edu__id">
+              <span class="edu__icon" aria-hidden="true"><svg><use href="#i-cap"></use></svg></span>
+              <div>
+                <h3 class="edu__degree">BCA, Computer Software Engineering</h3>
+                <p class="edu__where">Maharshi Dayanand University — India</p>
+              </div>
+            </div>
+            <p class="edu__dates">2022 — 2025</p>
+          </div>
+          <p class="text-soft" style="margin-top:var(--s-4);font-size:var(--fs-sm)">
+            Bachelor of Computer Applications covering programming fundamentals, data structures,
+            databases and software engineering practice — the base the AI work is built on.
+          </p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ==========================================================================
+     Projects
+     ========================================================================== -->
+<section class="section" id="projects" aria-labelledby="projects-title">
+  <div class="container">
+    <div class="section__head reveal">
+      <p class="eyebrow">Projects</p>
+      <h2 class="section__title" id="projects-title">Three systems, built to be trusted</h2>
+      <p class="section__lead">
+        Each one is public on GitHub with a live deployment. Open a case study for the
+        architecture, the decisions and the numbers.
+      </p>
+    </div>
+
+    <div class="projects__grid">
+
+      <!-- Project 01 -->
+      <article class="card project reveal" aria-labelledby="p1-title">
+        <div class="project__body">
+          <p class="project__index">PROJECT 01</p>
+          <h3 class="project__title" id="p1-title">ResearchPilot AI</h3>
+          <p class="project__kicker">Retrieval-Augmented Generation research engine</p>
+          <p class="project__desc">
+            A seven-stage RAG pipeline in Python and FastAPI that breaks a research question into
+            sub-questions, ranks the evidence, detects where sources disagree, and returns answers
+            that are grounded in citations it has actually verified.
+          </p>
+          <p class="project__problem">
+            <b>The problem:</b> RAG systems routinely cite sources that do not support — or do not
+            even contain — the claim attached to them. The citation looks authoritative, so nobody
+            checks it.
+          </p>
+          <ul class="project__impact">
+            <li><svg aria-hidden="true"><use href="#i-shield"></use></svg><span><b>100% citation coverage with zero invalid citations</b> in testing, by validating every generated citation against the retrieved evidence before it is returned</span></li>
+            <li><svg aria-hidden="true"><use href="#i-activity"></use></svg><span><b>Under 10 ms</b> to return a citation-grounded answer</span></li>
+            <li><svg aria-hidden="true"><use href="#i-layers"></use></svg><span>Contradiction detection surfaces <b>disagreement between sources</b> rather than silently picking one</span></li>
+          </ul>
+          <ul class="tag-list project__tags">
+            <li class="tag tag--accent">Python</li><li class="tag tag--accent">FastAPI</li>
+            <li class="tag">RAG</li><li class="tag">TF-IDF</li><li class="tag">Cosine similarity</li>
+            <li class="tag">Docker</li><li class="tag">GitHub Actions</li><li class="tag">Pytest</li>
+          </ul>
+          <div class="project__actions">
+            <button class="btn btn--primary btn--sm" type="button" data-case="case-researchpilot">
+              <svg aria-hidden="true"><use href="#i-eye"></use></svg>
+              Read case study
+            </button>
+            <a class="btn btn--solid btn--sm" href="https://researchpilot-ai-yw7y.onrender.com" target="_blank" rel="noopener noreferrer">
+              <svg aria-hidden="true"><use href="#i-external"></use></svg>
+              Live demo
+            </a>
+            <a class="btn btn--ghost btn--sm" href="https://github.com/Sanchitrana448/researchpilot-ai" target="_blank" rel="noopener noreferrer">
+              <svg aria-hidden="true"><use href="#i-github"></use></svg>
+              Source
+            </a>
+          </div>
+        </div>
+
+        <div class="project__visual">
+          <svg class="diagram" viewBox="0 0 400 400" role="img" aria-labelledby="p1-diagram-title">
+            <title id="p1-diagram-title">The seven stages of the ResearchPilot pipeline: query decomposition, TF-IDF retrieval, sliding-window chunking, hash deduplication, cosine ranking, source-quality re-ranking, and contradiction plus citation validation, producing a grounded answer.</title>
+            <rect class="d-box" x="30" y="10" width="340" height="36" rx="7"/>
+            <text class="d-num" x="44" y="33">01</text><text class="d-text" x="70" y="33">Query decomposition</text><text class="d-sub" x="356" y="33" text-anchor="end">sub-questions</text>
+            <path class="d-line" d="M200 46v12"/><path class="d-line" d="M196.5 53 200 58l3.5-5"/>
+
+            <rect class="d-box" x="30" y="58" width="340" height="36" rx="7"/>
+            <text class="d-num" x="44" y="81">02</text><text class="d-text" x="70" y="81">Evidence retrieval</text><text class="d-sub" x="356" y="81" text-anchor="end">TF-IDF</text>
+            <path class="d-line" d="M200 94v12"/><path class="d-line" d="M196.5 101 200 106l3.5-5"/>
+
+            <rect class="d-box" x="30" y="106" width="340" height="36" rx="7"/>
+            <text class="d-num" x="44" y="129">03</text><text class="d-text" x="70" y="129">Sliding-window chunking</text><text class="d-sub" x="356" y="129" text-anchor="end">context kept</text>
+            <path class="d-line" d="M200 142v12"/><path class="d-line" d="M196.5 149 200 154l3.5-5"/>
+
+            <rect class="d-box" x="30" y="154" width="340" height="36" rx="7"/>
+            <text class="d-num" x="44" y="177">04</text><text class="d-text" x="70" y="177">Deduplication</text><text class="d-sub" x="356" y="177" text-anchor="end">hash-based</text>
+            <path class="d-line" d="M200 190v12"/><path class="d-line" d="M196.5 197 200 202l3.5-5"/>
+
+            <rect class="d-box" x="30" y="202" width="340" height="36" rx="7"/>
+            <text class="d-num" x="44" y="225">05</text><text class="d-text" x="70" y="225">Relevance ranking</text><text class="d-sub" x="356" y="225" text-anchor="end">cosine similarity</text>
+            <path class="d-line" d="M200 238v12"/><path class="d-line" d="M196.5 245 200 250l3.5-5"/>
+
+            <rect class="d-box" x="30" y="250" width="340" height="36" rx="7"/>
+            <text class="d-num" x="44" y="273">06</text><text class="d-text" x="70" y="273">Source-quality re-rank</text><text class="d-sub" x="356" y="273" text-anchor="end">trust weighting</text>
+            <path class="d-line" d="M200 286v12"/><path class="d-line" d="M196.5 293 200 298l3.5-5"/>
+
+            <rect class="d-box d-box--accent" x="30" y="298" width="340" height="36" rx="7"/>
+            <text class="d-num" x="44" y="321">07</text><text class="d-accent-text" x="70" y="321">Contradiction + citation check</text><text class="d-sub" x="356" y="321" text-anchor="end">gate</text>
+            <path class="d-line--accent" d="M200 334v12"/><path class="d-line--accent" d="M196.5 341 200 346l3.5-5"/>
+
+            <rect class="d-box d-box--accent" x="30" y="346" width="340" height="44" rx="7"/>
+            <text class="d-accent-text" x="70" y="366">Citation-grounded answer</text>
+            <text class="d-sub" x="70" y="380">100% coverage · 0 invalid citations</text>
+          </svg>
+          <p class="project__visual-cap">Seven stages, one gate: nothing is returned that cannot be traced.</p>
+        </div>
+      </article>
+
+      <!-- Project 02 -->
+      <article class="card project project--flip reveal" aria-labelledby="p2-title">
+        <div class="project__body">
+          <p class="project__index">PROJECT 02</p>
+          <h3 class="project__title" id="p2-title">DocMind AI</h3>
+          <p class="project__kicker">Multimodal document intelligence platform</p>
+          <p class="project__desc">
+            A document processing API that ingests PDFs, scanned images and plain text, classifies
+            them across six document types, and extracts type-specific fields — attaching a
+            confidence score and a source location to every single value it returns.
+          </p>
+          <p class="project__problem">
+            <b>The problem:</b> OCR silently corrupts data. A dropped digit in a currency amount
+            still looks like a perfectly valid number downstream, and nothing in the pipeline
+            knows to doubt it.
+          </p>
+          <ul class="project__impact">
+            <li><svg aria-hidden="true"><use href="#i-shield"></use></svg><span>Per-field <b>confidence scoring with source provenance</b> — the system caught a genuine OCR digit-drop on a currency amount and routed it to human review instead of returning it as valid data</span></li>
+            <li><svg aria-hidden="true"><use href="#i-activity"></use></svg><span>Detects native PDF text layers and <b>bypasses OCR entirely</b> for digital documents, removing OCR error and processing time for that whole input class</span></li>
+            <li><svg aria-hidden="true"><use href="#i-layers"></use></svg><span>Rule-based classification across <b>six document types</b> with type-specific extraction</span></li>
+          </ul>
+          <ul class="tag-list project__tags">
+            <li class="tag tag--accent">Python</li><li class="tag tag--accent">FastAPI</li>
+            <li class="tag tag--accent">Tesseract OCR</li>
+            <li class="tag">Computer vision</li><li class="tag">Docker</li>
+            <li class="tag">Pydantic</li><li class="tag">Human-in-the-loop</li>
+          </ul>
+          <div class="project__actions">
+            <button class="btn btn--primary btn--sm" type="button" data-case="case-docmind">
+              <svg aria-hidden="true"><use href="#i-eye"></use></svg>
+              Read case study
+            </button>
+            <a class="btn btn--solid btn--sm" href="https://docmind-ai-8uct.onrender.com" target="_blank" rel="noopener noreferrer">
+              <svg aria-hidden="true"><use href="#i-external"></use></svg>
+              Live demo
+            </a>
+            <a class="btn btn--ghost btn--sm" href="https://github.com/Sanchitrana448/docmind-ai" target="_blank" rel="noopener noreferrer">
+              <svg aria-hidden="true"><use href="#i-github"></use></svg>
+              Source
+            </a>
+          </div>
+        </div>
+
+        <div class="project__visual">
+          <svg class="diagram" viewBox="0 0 560 300" role="img" aria-labelledby="p2-diagram-title">
+            <title id="p2-diagram-title">Documents enter and are probed for a native text layer; digital PDFs are parsed directly while scanned images go through Tesseract OCR. Both paths are classified, fields extracted, and scored for confidence, after which validated output is released and low-confidence fields are routed to human review.</title>
+
+            <rect class="d-box" x="16" y="76" width="96" height="40" rx="7"/>
+            <text class="d-text" x="28" y="94">Input</text><text class="d-sub" x="28" y="107">pdf / img / txt</text>
+
+            <path class="d-line" d="M112 96h24"/><path class="d-line" d="M131 92.5 136 96l-5 3.5"/>
+
+            <rect class="d-box d-box--accent" x="136" y="76" width="112" height="40" rx="7"/>
+            <text class="d-accent-text" x="148" y="94">Text layer?</text><text class="d-sub" x="148" y="107">layer probe</text>
+
+            <path class="d-line--accent" d="M248 96h20"/>
+            <path class="d-line--accent" d="M268 96V44h12"/><path class="d-line--accent" d="M275 40.5 280 44l-5 3.5"/>
+            <path class="d-line" d="M268 96v60h12"/><path class="d-line" d="M275 152.5 280 156l-5 3.5"/>
+            <text class="d-sub" x="256" y="62">yes</text>
+            <text class="d-sub" x="256" y="146">no</text>
+
+            <rect class="d-box" x="280" y="24" width="124" height="40" rx="7"/>
+            <text class="d-text" x="292" y="42">Direct parse</text><text class="d-sub" x="292" y="55">no OCR error</text>
+
+            <rect class="d-box" x="280" y="136" width="124" height="40" rx="7"/>
+            <text class="d-text" x="292" y="154">Tesseract OCR</text><text class="d-sub" x="292" y="167">image path</text>
+
+            <path class="d-line" d="M404 44h32v52"/>
+            <path class="d-line" d="M404 156h32v-60"/>
+            <path class="d-line" d="M436 96h8"/><path class="d-line" d="M439 92.5 444 96l-5 3.5"/>
+
+            <rect class="d-box" x="444" y="76" width="100" height="40" rx="7"/>
+            <text class="d-text" x="456" y="94">Classify</text><text class="d-sub" x="456" y="107">6 doc types</text>
+
+            <path class="d-line" d="M494 116v64h-32"/><path class="d-line" d="M465 176.5 462 180l3 3.5"/>
+
+            <rect class="d-box" x="338" y="200" width="206" height="40" rx="7"/>
+            <text class="d-text" x="350" y="218">Field extraction</text><text class="d-sub" x="350" y="231">type-specific</text>
+
+            <path class="d-line" d="M338 220h-20"/><path class="d-line" d="M323 216.5 318 220l5 3.5"/>
+
+            <rect class="d-box" x="112" y="200" width="206" height="40" rx="7"/>
+            <text class="d-text" x="124" y="218">Confidence + provenance</text><text class="d-sub" x="124" y="231">scored per field</text>
+
+            <path class="d-line" d="M112 220H96"/>
+            <path class="d-line--accent" d="M96 220v-38h-8"/><path class="d-line--accent" d="M91 178.5 88 182l3 3.5"/>
+            <path class="d-line" d="M96 220v46h-8"/><path class="d-line" d="M91 262.5 88 266l3 3.5"/>
+
+            <rect class="d-box d-box--accent" x="16" y="162" width="72" height="40" rx="7"/>
+            <text class="d-accent-text" x="26" y="180">Released</text><text class="d-sub" x="26" y="193">passed</text>
+
+            <rect class="d-box" x="16" y="246" width="72" height="40" rx="7" stroke-dasharray="4 3"/>
+            <text class="d-text" x="26" y="264">Human</text><text class="d-sub" x="26" y="277">review queue</text>
+          </svg>
+          <p class="project__visual-cap">Two ingestion paths, one confidence gate before anything is trusted.</p>
+        </div>
+      </article>
+
+      <!-- Project 03 -->
+      <article class="card project reveal" aria-labelledby="p3-title">
+        <div class="project__body">
+          <p class="project__index">PROJECT 03</p>
+          <h3 class="project__title" id="p3-title">MLForge</h3>
+          <p class="project__kicker">End-to-end MLOps and model monitoring platform</p>
+          <p class="project__desc">
+            A complete customer-churn MLOps pipeline: data validation, model benchmarking, a
+            versioned model registry, REST serving and live production monitoring — including
+            drift detection and a hot-swap retraining endpoint.
+          </p>
+          <p class="project__problem">
+            <b>The problem:</b> A model with a healthy ROC-AUC can still be useless in production.
+            Teams ship on the headline metric, then discover the model never catches the cases the
+            business actually cares about.
+          </p>
+          <ul class="project__impact">
+            <li><svg aria-hidden="true"><use href="#i-target"></use></svg><span>Benchmarked logistic regression, random forest and gradient boosting on a stratified 70/15/15 split — <b>0.806 validation ROC-AUC, 0.764 on an untouched holdout</b></span></li>
+            <li><svg aria-hidden="true"><use href="#i-shield"></use></svg><span><b>Diagnosed the model as unfit for its retention use case</b> — 0.30 recall at the default threshold — and specified cost-asymmetric threshold tuning as the remediation</span></li>
+            <li><svg aria-hidden="true"><use href="#i-activity"></use></svg><span>Feature <b>drift detection</b> comparing live request distributions to training statistics, plus joblib model versioning and a hot-swap retraining endpoint</span></li>
+          </ul>
+          <ul class="tag-list project__tags">
+            <li class="tag tag--accent">Python</li><li class="tag tag--accent">Scikit-learn</li>
+            <li class="tag tag--accent">FastAPI</li>
+            <li class="tag">Model registry</li><li class="tag">Drift detection</li>
+            <li class="tag">Docker</li><li class="tag">ROC-AUC</li><li class="tag">Threshold tuning</li>
+          </ul>
+          <div class="project__actions">
+            <button class="btn btn--primary btn--sm" type="button" data-case="case-mlforge">
+              <svg aria-hidden="true"><use href="#i-eye"></use></svg>
+              Read case study
+            </button>
+            <a class="btn btn--solid btn--sm" href="https://mlforge-o15e.onrender.com" target="_blank" rel="noopener noreferrer">
+              <svg aria-hidden="true"><use href="#i-external"></use></svg>
+              Live demo
+            </a>
+            <a class="btn btn--ghost btn--sm" href="https://github.com/Sanchitrana448/mlforge" target="_blank" rel="noopener noreferrer">
+              <svg aria-hidden="true"><use href="#i-github"></use></svg>
+              Source
+            </a>
+          </div>
+        </div>
+
+        <div class="project__visual">
+          <svg class="diagram" viewBox="0 0 540 236" role="img" aria-labelledby="p3-diagram-title">
+            <title id="p3-diagram-title">A closed MLOps loop: data validation feeds model benchmarking, which promotes a version into the model registry, which is served over REST, monitored for feature drift, and fed back into hot-swap retraining.</title>
+
+            <rect class="d-box" x="20" y="24" width="150" height="42" rx="7"/>
+            <text class="d-text" x="32" y="43">Data validation</text><text class="d-sub" x="32" y="56">schema + ranges</text>
+
+            <path class="d-line" d="M170 45h24"/><path class="d-line" d="M189 41.5 194 45l-5 3.5"/>
+
+            <rect class="d-box" x="194" y="24" width="150" height="42" rx="7"/>
+            <text class="d-text" x="206" y="43">Benchmarking</text><text class="d-sub" x="206" y="56">LR · RF · gradient boost</text>
+
+            <path class="d-line" d="M344 45h24"/><path class="d-line" d="M363 41.5 368 45l-5 3.5"/>
+
+            <rect class="d-box" x="368" y="24" width="150" height="42" rx="7"/>
+            <text class="d-text" x="380" y="43">Model registry</text><text class="d-sub" x="380" y="56">joblib · versioned</text>
+
+            <path class="d-line" d="M443 66v74"/><path class="d-line" d="M439.5 135 443 140l3.5-5"/>
+
+            <rect class="d-box" x="368" y="140" width="150" height="42" rx="7"/>
+            <text class="d-text" x="380" y="159">REST serving</text><text class="d-sub" x="380" y="172">FastAPI</text>
+
+            <path class="d-line" d="M368 161h-24"/><path class="d-line" d="M349 157.5 344 161l5 3.5"/>
+
+            <rect class="d-box" x="194" y="140" width="150" height="42" rx="7"/>
+            <text class="d-text" x="206" y="159">Drift detection</text><text class="d-sub" x="206" y="172">live vs training stats</text>
+
+            <path class="d-line" d="M194 161h-24"/><path class="d-line" d="M175 157.5 170 161l5 3.5"/>
+
+            <rect class="d-box d-box--accent" x="20" y="140" width="150" height="42" rx="7"/>
+            <text class="d-accent-text" x="32" y="159">Hot-swap retrain</text><text class="d-sub" x="32" y="172">endpoint</text>
+
+            <path class="d-line--accent" d="M95 140V71"/><path class="d-line--accent" d="M91.5 76 95 71l3.5 5"/>
+
+            <text class="d-sub" x="270" y="212" text-anchor="middle">0.806 validation ROC-AUC · 0.764 holdout · 0.30 recall flagged unfit at default threshold</text>
+          </svg>
+          <p class="project__visual-cap">A closed loop — serving feeds monitoring, monitoring feeds retraining.</p>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- ==========================================================================
+     Highlights
+     ========================================================================== -->
+<section class="section section--soft" id="highlights" aria-labelledby="highlights-title">
+  <div class="container">
+    <div class="section__head reveal">
+      <p class="eyebrow">Highlights</p>
+      <h2 class="section__title" id="highlights-title">Highlights &amp; achievements</h2>
+      <p class="section__lead">
+        The outcomes I would actually want to be judged on — engineering decisions and measured
+        results, drawn from the systems above.
+      </p>
+    </div>
+
+    <div class="highlights__grid">
+      <div class="card card--hover highlight reveal">
+        <span class="highlight__badge" aria-hidden="true"><svg><use href="#i-shield"></use></svg></span>
+        <p class="highlight__title">Eliminated fabricated-source hallucination</p>
+        <p class="highlight__body">
+          Built a citation validation layer that resolves every generated citation against retrieved
+          evidence — 100% citation coverage with zero invalid citations in testing.
+        </p>
+        <p class="highlight__tag">ResearchPilot AI</p>
+      </div>
+
+      <div class="card card--hover highlight reveal">
+        <span class="highlight__badge" aria-hidden="true"><svg><use href="#i-activity"></use></svg></span>
+        <p class="highlight__title">Sub-10ms grounded answers</p>
+        <p class="highlight__body">
+          Seven pipeline stages — decomposition, retrieval, chunking, deduplication, ranking,
+          re-ranking and verification — returning in under 10 milliseconds.
+        </p>
+        <p class="highlight__tag">ResearchPilot AI</p>
+      </div>
+
+      <div class="card card--hover highlight reveal">
+        <span class="highlight__badge" aria-hidden="true"><svg><use href="#i-eye"></use></svg></span>
+        <p class="highlight__title">Caught a real OCR data-corruption error</p>
+        <p class="highlight__body">
+          Per-field confidence scoring flagged a genuine digit-drop on a currency amount for human
+          review rather than passing it downstream as valid data.
+        </p>
+        <p class="highlight__tag">DocMind AI</p>
+      </div>
+
+      <div class="card card--hover highlight reveal">
+        <span class="highlight__badge" aria-hidden="true"><svg><use href="#i-target"></use></svg></span>
+        <p class="highlight__title">Called my own model unfit for production</p>
+        <p class="highlight__body">
+          Despite a 0.806 validation ROC-AUC, 0.30 recall at the default threshold made the churn
+          model unusable for retention — diagnosed, documented, and a remediation specified.
+        </p>
+        <p class="highlight__tag">MLForge</p>
+      </div>
+
+      <div class="card card--hover highlight reveal">
+        <span class="highlight__badge" aria-hidden="true"><svg><use href="#i-layers"></use></svg></span>
+        <p class="highlight__title">Honest evaluation discipline</p>
+        <p class="highlight__body">
+          Stratified 70/15/15 split with selection on validation and reporting on an untouched
+          holdout — 0.806 validation and 0.764 test ROC-AUC, both published.
+        </p>
+        <p class="highlight__tag">MLForge</p>
+      </div>
+
+      <div class="card card--hover highlight reveal">
+        <span class="highlight__badge" aria-hidden="true"><svg><use href="#i-server"></use></svg></span>
+        <p class="highlight__title">Three systems shipped, not prototyped</p>
+        <p class="highlight__body">
+          Every project containerised with Docker, tested with pytest, deployed through GitHub
+          Actions CI, and publicly reachable as a live demo.
+        </p>
+        <p class="highlight__tag">All projects</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ==========================================================================
+     Contact
+     ========================================================================== -->
+<section class="section" id="contact" aria-labelledby="contact-title">
+  <div class="container">
+    <div class="section__head reveal">
+      <p class="eyebrow">Contact</p>
+      <h2 class="section__title" id="contact-title">Let's build something worth trusting</h2>
+      <p class="section__lead">
+        I am actively looking for AI Engineer, Machine Learning Engineer and Generative AI Engineer
+        roles. If you are hiring, collaborating, or just want to argue about evaluation metrics —
+        get in touch.
+      </p>
+    </div>
+
+    <div class="contact__grid">
+      <div class="reveal">
+        <p class="contact__lead">Direct lines</p>
+        <div class="contact__list">
+          <a class="contact__item" href="mailto:sanchitrana448@gmail.com">
+            <span class="contact__icon" aria-hidden="true"><svg><use href="#i-mail"></use></svg></span>
+            <span><span class="contact__k">Email</span><span class="contact__v">sanchitrana448@gmail.com</span></span>
+          </a>
+          <a class="contact__item" href="tel:+447352671920">
+            <span class="contact__icon" aria-hidden="true"><svg><use href="#i-phone"></use></svg></span>
+            <span><span class="contact__k">Phone</span><span class="contact__v">+44 7352 671920</span></span>
+          </a>
+          <a class="contact__item" href="https://www.linkedin.com/in/sanchit--rana" target="_blank" rel="noopener noreferrer">
+            <span class="contact__icon" aria-hidden="true"><svg><use href="#i-linkedin"></use></svg></span>
+            <span><span class="contact__k">LinkedIn</span><span class="contact__v">in/sanchit--rana</span></span>
+          </a>
+          <a class="contact__item" href="https://github.com/Sanchitrana448" target="_blank" rel="noopener noreferrer">
+            <span class="contact__icon" aria-hidden="true"><svg><use href="#i-github"></use></svg></span>
+            <span><span class="contact__k">GitHub</span><span class="contact__v">Sanchitrana448</span></span>
+          </a>
+          <p class="contact__item">
+            <span class="contact__icon" aria-hidden="true"><svg><use href="#i-pin"></use></svg></span>
+            <span><span class="contact__k">Location</span><span class="contact__v">Bath, United Kingdom</span></span>
+          </p>
+        </div>
+
+        <a class="btn btn--solid btn--full" href="assets/Sanchit_Rana_CV.pdf" download style="margin-top:var(--s-4)">
+          <svg aria-hidden="true"><use href="#i-download"></use></svg>
+          Download CV (PDF)
+        </a>
+      </div>
+
+      <div class="card reveal">
+        <form class="contact__form" id="contact-form" novalidate>
+          <div class="contact__form-row">
+            <div class="field">
+              <label class="field__label" for="cf-name">Name <span class="field__req" aria-hidden="true">*</span></label>
+              <input class="field__control" id="cf-name" name="name" type="text" autocomplete="name"
+                     required placeholder="Jane Doe" aria-describedby="cf-name-err">
+              <p class="field__error" id="cf-name-err"></p>
+            </div>
+            <div class="field">
+              <label class="field__label" for="cf-email">Email <span class="field__req" aria-hidden="true">*</span></label>
+              <input class="field__control" id="cf-email" name="email" type="email" autocomplete="email"
+                     required placeholder="jane@company.com" aria-describedby="cf-email-err">
+              <p class="field__error" id="cf-email-err"></p>
+            </div>
+          </div>
+
+          <div class="field">
+            <label class="field__label" for="cf-subject">Subject <span class="field__req" aria-hidden="true">*</span></label>
+            <input class="field__control" id="cf-subject" name="subject" type="text"
+                   required placeholder="AI Engineer role at …" aria-describedby="cf-subject-err">
+            <p class="field__error" id="cf-subject-err"></p>
+          </div>
+
+          <div class="field">
+            <label class="field__label" for="cf-message">Message <span class="field__req" aria-hidden="true">*</span></label>
+            <textarea class="field__control" id="cf-message" name="message" required
+                      placeholder="A few lines about the role, the team, or what you are building."
+                      aria-describedby="cf-message-err"></textarea>
+            <p class="field__error" id="cf-message-err"></p>
+          </div>
+
+          <button class="btn btn--primary btn--full" type="submit">
+            <svg aria-hidden="true"><use href="#i-send"></use></svg>
+            Send message
+          </button>
+
+          <p class="form__status" id="cf-status" role="status" aria-live="polite"></p>
+
+          <p class="contact__note">
+            This form opens your email client with the message ready to send, so nothing is stored
+            on a third-party server. Prefer to copy the address instead?
+            <button class="btn btn--ghost btn--sm" type="button" id="copy-email" style="margin-top:.5rem">
+              <svg aria-hidden="true"><use href="#i-copy"></use></svg>
+              Copy email address
+            </button>
+          </p>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ==========================================================================
+     Footer
+     ========================================================================== -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer__top">
+      <div>
+        <p class="footer__name">Sanchit Rana</p>
+        <p class="footer__role">AI &amp; Machine Learning Engineer — Bath, United Kingdom</p>
+      </div>
+      <div class="footer__meta">
+        <nav class="footer__nav" aria-label="Footer navigation">
+          <a href="#about">About</a>
+          <a href="#skills">Skills</a>
+          <a href="#education">Education</a>
+          <a href="#projects">Projects</a>
+          <a href="#highlights">Highlights</a>
+          <a href="#contact">Contact</a>
+        </nav>
+        <div class="footer__socials">
+          <a class="icon-btn" href="https://github.com/Sanchitrana448" target="_blank" rel="noopener noreferrer" aria-label="GitHub profile (opens in a new tab)">
+            <svg aria-hidden="true"><use href="#i-github"></use></svg>
+          </a>
+          <a class="icon-btn" href="https://www.linkedin.com/in/sanchit--rana" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn profile (opens in a new tab)">
+            <svg aria-hidden="true"><use href="#i-linkedin"></use></svg>
+          </a>
+          <a class="icon-btn" href="mailto:sanchitrana448@gmail.com" aria-label="Email Sanchit Rana">
+            <svg aria-hidden="true"><use href="#i-mail"></use></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <p>&copy; <span id="year">2026</span> Sanchit Rana. All rights reserved.</p>
+      <p>Built from scratch — no framework, no tracking.</p>
+    </div>
+  </div>
+</footer>
+
+<button class="icon-btn to-top" id="to-top" type="button" aria-label="Back to top">
+  <svg aria-hidden="true"><use href="#i-arrow-up"></use></svg>
+</button>
+
+<!-- ==========================================================================
+     Case studies. Rendered inline when JavaScript is unavailable; lifted into
+     the dialog below when it is.
+     ========================================================================== -->
+<div class="case-store" id="case-store">
+  <div class="container">
+
+    <article class="case" id="case-researchpilot">
+      <div class="case__head">
+        <p class="eyebrow">Case study 01</p>
+        <h2 class="case__title">ResearchPilot AI</h2>
+        <p class="case__sub">Retrieval-Augmented Generation research engine · Python · FastAPI</p>
+      </div>
+
+      <div class="case__section">
+        <h3 class="case__h">The problem</h3>
+        <p>
+          Retrieval-augmented generation is sold as the fix for hallucination, but it moves the
+          problem rather than solving it. A model can still attach a citation to a claim the cited
+          source does not make — and because the output now carries a reference, it reads as more
+          trustworthy, not less. Anyone relying on that answer has no cheap way to tell the
+          difference.
+        </p>
+      </div>
+
+      <div class="case__section">
+        <h3 class="case__h">What I built</h3>
+        <ul class="case__list">
+          <li>A <b>seven-stage RAG pipeline</b> in Python and FastAPI: query decomposition, TF-IDF retrieval, sliding-window chunking, hash-based deduplication, cosine-similarity ranking, source-quality re-ranking, and a combined contradiction and citation-validation gate.</li>
+          <li>A <b>citation validation layer</b> that checks every generated citation against the evidence actually retrieved. A claim whose citation does not resolve is not returned.</li>
+          <li><b>Contradiction detection</b> across sources, so disagreement is surfaced to the reader instead of being silently resolved by whichever source ranked highest.</li>
+          <li><b>Sliding-window chunking</b> to preserve context across chunk boundaries, and <b>hash-based deduplication</b> to stop near-identical passages from inflating a source's apparent support.</li>
+          <li><b>Source-quality re-ranking</b> on top of pure similarity, so relevance alone cannot promote a weak source.</li>
+        </ul>
+      </div>
+
+      <div class="case__section">
+        <h3 class="case__h">Engineering decisions</h3>
+        <ul class="case__list">
+          <li><b>Verification as a gate, not a warning.</b> The validation layer sits in the return path. Unverifiable output never reaches the caller, so there is no state in which the API returns something it cannot substantiate.</li>
+          <li><b>TF-IDF with cosine similarity over an embedding service.</b> Deterministic, inspectable, no external dependency, and fast enough to keep whole-pipeline latency in single-digit milliseconds — which matters far more than marginal retrieval gains when every result must be verifiable.</li>
+          <li><b>Decomposition before retrieval.</b> Research questions are rarely single-fact lookups; splitting them first means each sub-question gets its own evidence set and its own citations.</li>
+        </ul>
+      </div>
+
+      <div class="case__section">
+        <h3 class="case__h">Results</h3>
+        <div class="case__results">
+          <div class="stat"><span class="stat__num">100%</span><span class="stat__label">Citation coverage</span><span class="stat__note">Every claim carries a resolvable citation</span></div>
+          <div class="stat"><span class="stat__num">0</span><span class="stat__label">Invalid citations</span><span class="stat__note">Across testing</span></div>
+          <div class="stat"><span class="stat__num">&lt;10ms</span><span class="stat__label">Answer latency</span><span class="stat__note">Full pipeline, end to end</span></div>
+          <div class="stat"><span class="stat__num">7</span><span class="stat__label">Pipeline stages</span><span class="stat__note">Decomposition to verification</span></div>
+        </div>
+      </div>
+
+      <div class="case__section">
+        <h3 class="case__h">Delivery</h3>
+        <p>
+          Containerised with Docker and deployed through a GitHub Actions CI pipeline that runs
+          pytest on every push — the same artefact that passes tests is the one that ships.
+        </p>
+      </div>
+
+      <div class="case__section">
+        <h3 class="case__h">Stack</h3>
+        <ul class="tag-list">
+          <li class="tag tag--accent">Python</li><li class="tag tag--accent">FastAPI</li>
+          <li class="tag">RAG</li><li class="tag">TF-IDF</li><li class="tag">Cosine similarity</li>
+          <li class="tag">Semantic search</li><li class="tag">Docker</li>
+          <li class="tag">GitHub Actions</li><li class="tag">Pytest</li><li class="tag">Uvicorn</li>
+        </ul>
+      </div>
+
+      <div class="case__actions">
+        <a class="btn btn--primary btn--sm" href="https://researchpilot-ai-yw7y.onrender.com" target="_blank" rel="noopener noreferrer">
+          <svg aria-hidden="true"><use href="#i-external"></use></svg> Open live demo
+        </a>
+        <a class="btn btn--solid btn--sm" href="https://github.com/Sanchitrana448/researchpilot-ai" target="_blank" rel="noopener noreferrer">
+          <svg aria-hidden="true"><use href="#i-github"></use></svg> View source
+        </a>
+      </div>
+    </article>
+
+    <article class="case" id="case-docmind">
+      <div class="case__head">
+        <p class="eyebrow">Case study 02</p>
+        <h2 class="case__title">DocMind AI</h2>
+        <p class="case__sub">Multimodal document intelligence platform · Python · FastAPI · Tesseract</p>
+      </div>
+
+      <div class="case__section">
+        <h3 class="case__h">The problem</h3>
+        <p>
+          Document extraction pipelines fail quietly. OCR misreads a character, a dropped digit
+          turns £1,240 into £140, and the value flows downstream looking exactly as valid as every
+          other number in the payload. By the time anyone notices, the error is several systems
+          deep. The failure is not that OCR makes mistakes — it is that nothing in the pipeline
+          knows which values to doubt.
+        </p>
+      </div>
+
+      <div class="case__section">
+        <h3 class="case__h">What I built</h3>
+        <ul class="case__list">
+          <li>A <b>document processing API</b> accepting PDFs, scanned images and plain text through a single ingestion interface.</li>
+          <li><b>Rule-based classification across six document types</b>, each routed to its own type-specific field extraction logic.</li>
+          <li><b>Per-field confidence scoring with source provenance</b> — every extracted value carries both a confidence score and a reference to where in the document it came from.</li>
+          <li><b>Automated validation</b> with a human-in-the-loop path: values that fail confidence or validation checks are routed for review instead of being returned as data.</li>
+          <li>A <b>text-layer probe</b> that detects native PDF text and bypasses OCR entirely for digital documents.</li>
+        </ul>
+      </div>
+
+      <div class="case__section">
+        <h3 class="case__h">Engineering decisions</h3>
+        <ul class="case__list">
+          <li><b>Do not OCR what you can read.</b> Digital PDFs already carry a text layer; running OCR over a rendered image of that text introduces error where there was none. Detecting the layer and parsing it directly removed both the error class and the processing time for that entire input class.</li>
+          <li><b>Confidence is a first-class field, not logging.</b> Scoring lives in the response contract, so a consumer can make its own decision about a low-confidence value rather than discovering the problem later.</li>
+          <li><b>Rule-based classification over a trained classifier.</b> Six well-defined document types with clear structural signals do not need a model — and rules are auditable when a misclassification has to be explained.</li>
+        </ul>
+      </div>
+
+      <div class="case__section">
+        <h3 class="case__h">The result that mattered most</h3>
+        <p>
+          During testing the system encountered a genuine OCR digit-drop on a currency amount. It
+          did not return the corrupted figure and it did not fail the request — it flagged the
+          field for human-in-the-loop review, which is exactly the behaviour the confidence layer
+          was built to produce. A system that catches its own bad output is worth more than one
+          that is merely accurate most of the time.
+        </p>
+      </div>
+
+      <div class="case__section">
+        <h3 class="case__h">Results</h3>
+        <div class="case__results">
+          <div class="stat"><span class="stat__num">6</span><span class="stat__label">Document types</span><span class="stat__note">Classified with type-specific extraction</span></div>
+          <div class="stat"><span class="stat__num">3</span><span class="stat__label">Input modes</span><span class="stat__note">PDF, scanned image, plain text</span></div>
+          <div class="stat"><span class="stat__num">1</span><span class="stat__label">Real error caught</span><span class="stat__note">OCR digit-drop routed to review</span></div>
+        </div>
+      </div>
+
+      <div class="case__section">
+        <h3 class="case__h">Stack</h3>
+        <ul class="tag-list">
+          <li class="tag tag--accent">Python</li><li class="tag tag--accent">FastAPI</li>
+          <li class="tag tag--accent">Tesseract OCR</li>
+          <li class="tag">Computer vision</li><li class="tag">Pydantic</li>
+          <li class="tag">Data validation</li><li class="tag">Human-in-the-loop</li><li class="tag">Docker</li>
+        </ul>
+      </div>
+
+      <div class="case__actions">
+        <a class="btn btn--primary btn--sm" href="https://docmind-ai-8uct.onrender.com" target="_blank" rel="noopener noreferrer">
+          <svg aria-hidden="true"><use href="#i-external"></use></svg> Open live demo
+        </a>
+        <a class="btn btn--solid btn--sm" href="https://github.com/Sanchitrana448/docmind-ai" target="_blank" rel="noopener noreferrer">
+          <svg aria-hidden="true"><use href="#i-github"></use></svg> View source
+        </a>
+      </div>
+    </article>
+
+    <article class="case" id="case-mlforge">
+      <div class="case__head">
+        <p class="eyebrow">Case study 03</p>
+        <h2 class="case__title">MLForge</h2>
+        <p class="case__sub">End-to-end MLOps and model monitoring platform · Python · Scikit-learn · FastAPI</p>
+      </div>
+
+      <div class="case__section">
+        <h3 class="case__h">The problem</h3>
+        <p>
+          Churn models get shipped on their ROC-AUC. But ROC-AUC measures ranking quality across
+          all thresholds, and a retention team does not operate across all thresholds — it operates
+          at one, and it only cares about the customers the model actually flags. A model can look
+          strong on the headline metric and still miss most of the churners it exists to catch.
+        </p>
+      </div>
+
+      <div class="case__section">
+        <h3 class="case__h">What I built</h3>
+        <ul class="case__list">
+          <li>A <b>complete MLOps pipeline</b> for customer churn prediction: data validation, model benchmarking, a versioned model registry, REST API serving and production monitoring.</li>
+          <li><b>Benchmarking across logistic regression, random forest and gradient boosting</b> on a stratified 70/15/15 train/validation/test split, selecting on validation and reporting on an untouched holdout.</li>
+          <li><b>Feature drift detection</b> comparing live request distributions against the training statistics, so a degrading input distribution is visible before the metrics move.</li>
+          <li>A <b>hot-swap retraining endpoint</b> and joblib-based model versioning, so a new model can replace the serving one without redeploying the service.</li>
+        </ul>
+      </div>
+
+      <div class="case__section">
+        <h3 class="case__h">The decision I am proudest of</h3>
+        <p>
+          The best model reached a <b>0.806 validation ROC-AUC</b> and held up at <b>0.764 on the
+          untouched test set</b> — respectable numbers, and the easy move would have been to ship
+          it and quote them. Instead I checked the operating point the business would actually use
+          and found <b>0.30 recall at the default threshold</b>: the model missed roughly seven in
+          ten churners. I documented it as unfit for the retention use case and specified
+          cost-asymmetric threshold tuning as the remediation, on the grounds that a missed churner
+          costs far more than a wasted retention offer.
+        </p>
+      </div>
+
+      <div class="case__section">
+        <h3 class="case__h">Engineering decisions</h3>
+        <ul class="case__list">
+          <li><b>An untouched holdout, reported honestly.</b> Selection happened on validation; the test set was opened once. The 0.042 gap between the two is information, not something to hide.</li>
+          <li><b>Stratified splitting.</b> Churn is imbalanced — an unstratified split would put a different class balance in each fold and make the comparison between models meaningless.</li>
+          <li><b>Drift detection against training statistics.</b> Model quality decays because the inputs change. Watching feature distributions catches that before the outcome metrics do.</li>
+        </ul>
+      </div>
+
+      <div class="case__section">
+        <h3 class="case__h">Results</h3>
+        <div class="case__results">
+          <div class="stat"><span class="stat__num">0.806</span><span class="stat__label">Validation ROC-AUC</span><span class="stat__note">Best of three benchmarked models</span></div>
+          <div class="stat"><span class="stat__num">0.764</span><span class="stat__label">Test ROC-AUC</span><span class="stat__note">Untouched holdout set</span></div>
+          <div class="stat"><span class="stat__num">0.30</span><span class="stat__label">Recall at default</span><span class="stat__note">Diagnosed as unfit for the use case</span></div>
+          <div class="stat"><span class="stat__num">3</span><span class="stat__label">Models benchmarked</span><span class="stat__note">LR, random forest, gradient boosting</span></div>
+        </div>
+      </div>
+
+      <div class="case__section">
+        <h3 class="case__h">Stack</h3>
+        <ul class="tag-list">
+          <li class="tag tag--accent">Python</li><li class="tag tag--accent">Scikit-learn</li>
+          <li class="tag tag--accent">FastAPI</li>
+          <li class="tag">Pandas</li><li class="tag">NumPy</li><li class="tag">Model registry</li>
+          <li class="tag">Model versioning</li><li class="tag">Drift detection</li>
+          <li class="tag">Threshold tuning</li><li class="tag">Docker</li>
+        </ul>
+      </div>
+
+      <div class="case__actions">
+        <a class="btn btn--primary btn--sm" href="https://mlforge-o15e.onrender.com" target="_blank" rel="noopener noreferrer">
+          <svg aria-hidden="true"><use href="#i-external"></use></svg> Open live demo
+        </a>
+        <a class="btn btn--solid btn--sm" href="https://github.com/Sanchitrana448/mlforge" target="_blank" rel="noopener noreferrer">
+          <svg aria-hidden="true"><use href="#i-github"></use></svg> View source
+        </a>
+      </div>
+    </article>
+
+  </div>
+</div>
+
+<!-- Case study dialog (populated by JS) -->
+<div class="modal" id="case-modal" role="dialog" aria-modal="true" aria-labelledby="case-modal-label" hidden>
+  <div class="modal__scrim" data-close></div>
+  <div class="modal__panel" role="document">
+    <button class="icon-btn modal__close" type="button" data-close aria-label="Close case study">
+      <svg aria-hidden="true"><use href="#i-close"></use></svg>
+    </button>
+    <div class="modal__body" id="case-modal-body">
+      <h2 class="sr-only" id="case-modal-label">Project case study</h2>
+    </div>
+  </div>
+</div>
+
+<script src="assets/js/theme.js" defer></script>
+<script src="assets/js/nav.js" defer></script>
+<script src="assets/js/reveal.js" defer></script>
+<script src="assets/js/counters.js" defer></script>
+<script src="assets/js/case-modal.js" defer></script>
+<script src="assets/js/contact-form.js" defer></script>
+</body>
+</html>

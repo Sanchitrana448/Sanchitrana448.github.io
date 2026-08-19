@@ -1,0 +1,343 @@
+/* ==========================================================================
+   Components - reusable UI building blocks used across every section.
+   ========================================================================== */
+
+/* ---- Button ------------------------------------------------------------- */
+
+.btn {
+  --btn-bg: transparent;
+  --btn-fg: var(--text);
+  --btn-bd: var(--border-strong);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.6rem;
+  min-height: 2.9rem;
+  padding: 0.75rem 1.35rem;
+  border: 1px solid var(--btn-bd);
+  border-radius: var(--r-full);
+  background: var(--btn-bg);
+  color: var(--btn-fg);
+  font-size: var(--fs-sm);
+  font-weight: 600;
+  letter-spacing: 0.01em;
+  text-decoration: none;
+  white-space: nowrap;
+  transition:
+    transform var(--dur) var(--ease),
+    background-color var(--dur) var(--ease),
+    border-color var(--dur) var(--ease),
+    box-shadow var(--dur) var(--ease),
+    color var(--dur) var(--ease);
+}
+
+.btn svg { flex: none; width: 1.05em; height: 1.05em; }
+
+.btn:hover { transform: translateY(-2px); color: var(--btn-fg); }
+.btn:active { transform: translateY(0); }
+
+.btn--primary {
+  --btn-bg: var(--accent);
+  --btn-fg: var(--accent-ink);
+  --btn-bd: transparent;
+  box-shadow: var(--shadow-md);
+}
+
+.btn--primary:hover { box-shadow: var(--glow); }
+
+.btn--ghost { --btn-bg: transparent; }
+
+.btn--ghost:hover {
+  background: var(--accent-soft);
+  border-color: var(--accent-line);
+  color: var(--accent);
+}
+
+.btn--solid {
+  --btn-bg: var(--surface-2);
+  --btn-bd: var(--border);
+}
+
+.btn--solid:hover { background: var(--surface-3); border-color: var(--border-strong); }
+
+.btn--sm { min-height: 2.4rem; padding: 0.5rem 1rem; font-size: var(--fs-xs); }
+
+/* Touch devices get a full 44px target even on the compact buttons. */
+@media (pointer: coarse) {
+  .btn--sm { min-height: 2.75rem; padding-inline: 1.1rem; }
+}
+
+.btn--full { width: 100%; }
+
+/* Icon-only button - stays a comfortable touch target on mobile */
+.icon-btn {
+  display: inline-grid;
+  place-items: center;
+  width: 2.75rem;
+  height: 2.75rem;
+  border: 1px solid var(--border);
+  border-radius: var(--r-full);
+  color: var(--text-soft);
+  background: transparent;
+  transition:
+    color var(--dur) var(--ease),
+    border-color var(--dur) var(--ease),
+    background-color var(--dur) var(--ease),
+    transform var(--dur) var(--ease);
+}
+
+.icon-btn svg { width: 1.15rem; height: 1.15rem; }
+
+.icon-btn:hover {
+  color: var(--accent);
+  border-color: var(--accent-line);
+  background: var(--accent-soft);
+  transform: translateY(-2px);
+}
+
+/* ---- Card --------------------------------------------------------------- */
+
+.card {
+  position: relative;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--r-lg);
+  padding: clamp(1.35rem, 1rem + 1.1vw, 2rem);
+  transition:
+    border-color var(--dur) var(--ease),
+    transform var(--dur) var(--ease),
+    box-shadow var(--dur) var(--ease),
+    background-color var(--dur) var(--ease);
+}
+
+.card--hover:hover {
+  transform: translateY(-4px);
+  border-color: var(--accent-line);
+  box-shadow: var(--shadow-lg);
+}
+
+.card__title { font-size: var(--fs-xl); }
+
+/* ---- Tag / chip --------------------------------------------------------- */
+
+.tag-list { display: flex; flex-wrap: wrap; gap: 0.5rem; }
+
+.tag {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.34rem 0.7rem;
+  border: 1px solid var(--border);
+  border-radius: var(--r-sm);
+  background: var(--surface-2);
+  color: var(--text-soft);
+  font-size: var(--fs-xs);
+  font-weight: 500;
+  line-height: 1.4;
+}
+
+.tag--accent {
+  color: var(--accent);
+  border-color: var(--accent-line);
+  background: var(--accent-soft);
+}
+
+/* ---- Stat --------------------------------------------------------------- */
+
+.stat {
+  padding: clamp(1.1rem, 0.9rem + 0.7vw, 1.5rem);
+  border: 1px solid var(--border);
+  border-radius: var(--r-md);
+  background: var(--surface);
+}
+
+.stat__num {
+  display: block;
+  font-family: var(--font-display);
+  font-size: clamp(1.9rem, 1.5rem + 1.5vw, 2.6rem);
+  font-weight: 700;
+  line-height: 1;
+  letter-spacing: -0.03em;
+  color: var(--accent);
+  font-variant-numeric: tabular-nums;
+}
+
+.stat__label {
+  display: block;
+  margin-top: 0.55rem;
+  font-size: var(--fs-sm);
+  font-weight: 600;
+  color: var(--text);
+}
+
+.stat__note {
+  display: block;
+  margin-top: 0.2rem;
+  font-size: var(--fs-xs);
+  color: var(--text-mute);
+  line-height: 1.5;
+}
+
+/* ---- Timeline ----------------------------------------------------------- */
+
+.timeline {
+  display: grid;
+  gap: var(--s-5);
+  position: relative;
+  padding-left: 2rem;
+}
+
+.timeline::before {
+  content: "";
+  position: absolute;
+  left: 0.44rem;
+  top: 0.6rem;
+  bottom: 0.6rem;
+  width: 1px;
+  background: linear-gradient(to bottom, var(--accent-line), var(--border), transparent);
+}
+
+.timeline__item { position: relative; }
+
+.timeline__dot {
+  position: absolute;
+  left: -2rem;
+  top: 0.5rem;
+  width: 0.95rem;
+  height: 0.95rem;
+  border-radius: var(--r-full);
+  background: var(--bg);
+  border: 2px solid var(--accent);
+  box-shadow: 0 0 0 4px var(--accent-soft);
+}
+
+/* ---- Modal (project case study) ----------------------------------------- */
+
+.modal {
+  position: fixed;
+  inset: 0;
+  z-index: 120;
+  display: grid;
+  place-items: end center;
+  visibility: hidden;
+}
+
+.modal.is-open { visibility: visible; }
+
+.modal__scrim {
+  position: absolute;
+  inset: 0;
+  background: rgba(3, 6, 12, 0.72);
+  opacity: 0;
+  transition: opacity var(--dur) var(--ease);
+}
+
+.modal.is-open .modal__scrim { opacity: 1; }
+
+.modal__panel {
+  position: relative;
+  width: min(940px, 100%);
+  max-height: 92vh;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  background: var(--bg-soft);
+  border: 1px solid var(--border-strong);
+  border-radius: var(--r-xl) var(--r-xl) 0 0;
+  box-shadow: var(--shadow-lg);
+  transform: translateY(3%);
+  opacity: 0;
+  transition:
+    transform var(--dur-slow) var(--ease-out),
+    opacity var(--dur) var(--ease);
+}
+
+.modal.is-open .modal__panel { transform: none; opacity: 1; }
+
+@media (min-width: 768px) {
+  .modal { place-items: center; padding: var(--s-5); }
+  .modal__panel { border-radius: var(--r-xl); max-height: 88vh; }
+}
+
+.modal__close {
+  position: sticky;
+  top: 0.85rem;
+  float: right;
+  margin: 0.85rem 0.85rem 0 0;
+  z-index: 2;
+  background: var(--surface-2);
+  border-color: var(--border-strong);
+}
+
+.modal__body {
+  padding: clamp(1.5rem, 1rem + 2.4vw, 3rem);
+  padding-top: 0;
+}
+
+/* ---- Form --------------------------------------------------------------- */
+
+.field { display: grid; gap: 0.4rem; }
+
+.field__label { font-size: var(--fs-sm); font-weight: 600; color: var(--text); }
+
+.field__req { color: var(--accent); }
+
+.field__control {
+  width: 100%;
+  padding: 0.8rem 0.95rem;
+  background: var(--surface-2);
+  border: 1px solid var(--border);
+  border-radius: var(--r-md);
+  color: var(--text);
+  font-size: var(--fs-sm);
+  transition:
+    border-color var(--dur) var(--ease),
+    box-shadow var(--dur) var(--ease),
+    background-color var(--dur) var(--ease);
+}
+
+.field__control::placeholder { color: var(--text-mute); }
+
+.field__control:focus {
+  outline: none;
+  border-color: var(--accent);
+  box-shadow: 0 0 0 3px var(--accent-soft);
+  background: var(--surface);
+}
+
+textarea.field__control { min-height: 8.5rem; resize: vertical; }
+
+.field__error {
+  font-size: var(--fs-xs);
+  color: #ff8189;
+  min-height: 1rem;
+}
+
+.field__control[aria-invalid="true"] { border-color: #ff8189; }
+
+:root[data-theme="light"] .field__error { color: #c62828; }
+:root[data-theme="light"] .field__control[aria-invalid="true"] { border-color: #c62828; }
+
+.form__status {
+  font-size: var(--fs-sm);
+  color: var(--accent);
+  min-height: 1.4rem;
+  line-height: 1.5;
+}
+
+/* ---- Diagram (inline SVG system drawings) -------------------------------- */
+
+.diagram {
+  width: 100%;
+  height: auto;
+  border: 1px solid var(--border);
+  border-radius: var(--r-md);
+  background: var(--surface-2);
+}
+
+.diagram .d-box { fill: var(--surface); stroke: var(--border-strong); stroke-width: 1; }
+.diagram .d-box--accent { fill: var(--accent-soft); stroke: var(--accent-line); stroke-width: 1; }
+.diagram .d-text { fill: var(--text); font-family: var(--font-body); font-size: 11px; font-weight: 600; }
+.diagram .d-sub { fill: var(--text-mute); font-family: var(--font-mono); font-size: 8.5px; letter-spacing: 0.03em; }
+.diagram .d-line { stroke: var(--border-strong); stroke-width: 1.25; fill: none; }
+.diagram .d-line--accent { stroke: var(--accent); stroke-width: 1.5; fill: none; }
+.diagram .d-num { fill: var(--accent); font-family: var(--font-mono); font-size: 8.5px; font-weight: 600; }
+.diagram .d-accent-text { fill: var(--accent); font-family: var(--font-body); font-size: 11px; font-weight: 600; }

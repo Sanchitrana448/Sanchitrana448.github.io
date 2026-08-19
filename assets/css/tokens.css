@@ -1,0 +1,122 @@
+/* ==========================================================================
+   Design tokens — the single source of truth for colour, type, space, motion.
+   Change values here and the whole site follows.
+   ========================================================================== */
+
+:root {
+  /* ---- Type ------------------------------------------------------------ */
+  --font-display: "Sora", "Segoe UI", system-ui, -apple-system, sans-serif;
+  --font-body: "Inter", "Segoe UI", system-ui, -apple-system, sans-serif;
+  --font-mono: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace;
+
+  /* Fluid type scale (min 360px viewport → max 1280px) */
+  --fs-xs: 0.78rem;
+  --fs-sm: 0.875rem;
+  --fs-base: clamp(0.98rem, 0.94rem + 0.18vw, 1.06rem);
+  --fs-lg: clamp(1.08rem, 1.01rem + 0.34vw, 1.28rem);
+  --fs-xl: clamp(1.3rem, 1.15rem + 0.6vw, 1.65rem);
+  --fs-2xl: clamp(1.65rem, 1.36rem + 1.2vw, 2.4rem);
+  --fs-3xl: clamp(2.1rem, 1.6rem + 2.1vw, 3.4rem);
+  --fs-hero: clamp(2.5rem, 1.6rem + 3.9vw, 5rem);
+
+  --lh-tight: 1.08;
+  --lh-snug: 1.28;
+  --lh-body: 1.68;
+
+  --tracking-eyebrow: 0.16em;
+  --tracking-tight: -0.022em;
+
+  /* ---- Space ----------------------------------------------------------- */
+  --s-1: 0.25rem;
+  --s-2: 0.5rem;
+  --s-3: 0.75rem;
+  --s-4: 1rem;
+  --s-5: 1.5rem;
+  --s-6: 2rem;
+  --s-7: 3rem;
+  --s-8: 4rem;
+  --s-9: 6rem;
+  --section-y: clamp(4.5rem, 3rem + 7vw, 8.5rem);
+  --container: 1180px;
+  --gutter: clamp(1.15rem, 0.6rem + 2.4vw, 2.5rem);
+
+  /* ---- Radii ----------------------------------------------------------- */
+  --r-sm: 8px;
+  --r-md: 12px;
+  --r-lg: 18px;
+  --r-xl: 26px;
+  --r-full: 999px;
+
+  /* ---- Motion ---------------------------------------------------------- */
+  --ease: cubic-bezier(0.22, 0.61, 0.36, 1);
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --dur-fast: 140ms;
+  --dur: 240ms;
+  --dur-slow: 620ms;
+
+  --focus-ring: 2px solid var(--accent);
+  --focus-offset: 3px;
+}
+
+/* ---- Dark theme (default) ---------------------------------------------- */
+:root,
+:root[data-theme="dark"] {
+  color-scheme: dark;
+
+  --bg: #070a10;
+  --bg-soft: #0b1017;
+  --surface: #0f151f;
+  --surface-2: #141c28;
+  --surface-3: #1a2431;
+
+  --border: rgba(255, 255, 255, 0.09);
+  --border-strong: rgba(255, 255, 255, 0.16);
+
+  --text: #e9edf4;
+  --text-soft: #a6b1c2;
+  --text-mute: #808c9c;
+
+  --accent: #58c4ff;
+  --accent-soft: rgba(88, 196, 255, 0.13);
+  --accent-line: rgba(88, 196, 255, 0.34);
+  --accent-ink: #04121d;
+  --accent-2: #8b7cff;
+
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.4);
+  --shadow-md: 0 10px 26px -12px rgba(0, 0, 0, 0.75);
+  --shadow-lg: 0 26px 60px -26px rgba(0, 0, 0, 0.85);
+  --glow: 0 0 0 1px var(--accent-line), 0 18px 50px -22px rgba(88, 196, 255, 0.5);
+
+  --grid-line: rgba(255, 255, 255, 0.035);
+}
+
+/* ---- Light theme -------------------------------------------------------- */
+:root[data-theme="light"] {
+  color-scheme: light;
+
+  --bg: #fbfcfe;
+  --bg-soft: #f2f5f9;
+  --surface: #ffffff;
+  --surface-2: #f6f8fc;
+  --surface-3: #eef2f8;
+
+  --border: rgba(12, 20, 34, 0.11);
+  --border-strong: rgba(12, 20, 34, 0.2);
+
+  --text: #0c1420;
+  --text-soft: #48566b;
+  --text-mute: #5a6675;
+
+  --accent: #0a66c2;
+  --accent-soft: rgba(10, 102, 194, 0.09);
+  --accent-line: rgba(10, 102, 194, 0.3);
+  --accent-ink: #ffffff;
+  --accent-2: #5b4bd6;
+
+  --shadow-sm: 0 1px 2px rgba(12, 20, 34, 0.06);
+  --shadow-md: 0 10px 26px -14px rgba(12, 20, 34, 0.24);
+  --shadow-lg: 0 26px 60px -28px rgba(12, 20, 34, 0.28);
+  --glow: 0 0 0 1px var(--accent-line), 0 18px 46px -24px rgba(10, 102, 194, 0.4);
+
+  --grid-line: rgba(12, 20, 34, 0.045);
+}

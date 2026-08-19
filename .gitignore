@@ -1,0 +1,8 @@
+# Source files kept locally; the published site uses the processed copies
+# in assets/ (assets/Sanchit_Rana_CV.pdf, assets/img/portrait.*)
+Potrait.jpg
+Sanchit_Rana_Resumev1.pdf
+
+# OS cruft
+Thumbs.db
+.DS_Store
