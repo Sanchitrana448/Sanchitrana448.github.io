@@ -69,8 +69,12 @@ root. Three things were done to it deliberately:
   the same file works on both the dark and the light theme with no frame,
   border or backing plate.
 
-It renders at 88-124px. To swap the photo, replace both files with a square
-image given the same treatment; nothing in the CSS needs changing.
+It renders at 141-198px stacked on phones and tablets, and 280-432px beside the
+heading from 1000px up. The asset is 780px square so it still holds up on a
+high-DPI display at the largest size — note the source photo is only 553px
+wide, so that last stretch is upscaled and cannot gain real detail. To swap the
+photo, replace both files with a square image given the same treatment; nothing
+in the CSS needs changing.
 
 `assets/img/og.jpg` is the 1200x630 social-share card that appears when the link
 is posted to LinkedIn, Slack or X. It embeds the same portrait, so regenerate it
@@ -193,7 +197,7 @@ These are properties of the build worth preserving if you edit it:
   restores focus to the button that opened it, and Escape closes both the dialog
   and the mobile menu.
 - **Touch.** Interactive controls are at least 44×44 CSS px on coarse pointers.
-- **Weight.** Around 210 KB uncompressed for the entire site including the
+- **Weight.** Around 245 KB uncompressed for the entire site including the
   portrait, with Google Fonts as the only third-party request.
 - **Layout stability.** The portrait carries explicit `width`/`height` and a
   fixed `aspect-ratio`, so nothing shifts as it loads.
