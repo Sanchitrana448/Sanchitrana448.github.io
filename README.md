@@ -62,8 +62,14 @@ root. Three things were done to it deliberately:
 
 - **Greyscale with a mild contrast lift**, so it reads as a portrait rather than
   a snapshot and never fights the accent colour.
+- **A wider frame than the source allows.** The selfie is tight, so the square
+  canvas is built larger than the file and the margins are filled with a
+  blurred, scaled copy of the same photo. That fill lands in the defocused zone
+  under the feathered rim, so the join does not read.
 - **A defocused surround.** An elliptical mask following the head keeps the face
-  sharp while the wall and window behind him blur and lose contrast.
+  sharp while the wall and window behind him blur and lose contrast. Note the
+  window sits directly behind his head, so no geometric mask can remove it
+  entirely — a photo against a plain wall would.
 - **A feathered rim.** The alpha ramps out over the last few pixels, so the
   circle dissolves into the page instead of cutting against it — which is why
   the same file works on both the dark and the light theme with no frame,
